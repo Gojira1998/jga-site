@@ -1,0 +1,30 @@
+/* v7: parede de videos verticais (estilo "a semana passa" da referencia, versao B dos posts).
+   Um celular tocando um video; a camera se afasta e ele vira um quadro numa parede de videos;
+   a parede deita em 3D e os cartoes de estilo se levantam. Desenhado por render(p) em v7.js. */
+.p7{position:relative;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(70% 60% at 50% 60%,#17140f 0,#0B0B0C 70%);color:#fff}
+.p7-mundo{position:absolute;left:50%;top:50%;width:0;height:0;perspective:1500px;transform-style:preserve-3d}
+.p7-parede{position:absolute;display:flex;gap:var(--g);transform-style:preserve-3d;will-change:transform}
+.p7-col{display:flex;flex-direction:column;gap:var(--g);transform-style:preserve-3d}
+.p7-t{position:relative;width:var(--w);aspect-ratio:9/16;border-radius:calc(var(--w) * .07);background:#141414;transform-style:preserve-3d;transform-origin:50% 100%}
+.p7-t>img,.p7-t>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.p7-t.de-pe{cursor:pointer}
+.p7-t .sombra{position:absolute;inset:6% 4% -4%;border-radius:inherit;background:rgba(0,0,0,.75);filter:blur(10px);transform:translateZ(-1px);opacity:0}
+.p7-t .rotulo{position:absolute;left:50%;top:-14%;translate:-50% 0;white-space:nowrap;padding:.32em .8em;border-radius:999px;background:linear-gradient(100deg,#FFD08A,#F7A04A 45%,#E5781B);color:#1a0d00;font-weight:700;font-size:calc(var(--w) * .1);opacity:0;box-shadow:0 6px 18px -6px rgba(247,160,74,.8)}
+.p7-t .tocar{position:absolute;right:7%;bottom:5%;width:22%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;opacity:0}
+.p7-t .tocar::before{content:"";border-left:calc(var(--w) * .06) solid #111;border-block:calc(var(--w) * .04) solid transparent;margin-left:8%}
+.p7-moldura{position:absolute;inset:calc(var(--w) * -.045);border-radius:calc(var(--w) * .11);border:calc(var(--w) * .045) solid #1b1b1b;box-shadow:0 0 0 1px #333,0 30px 60px -20px rgba(0,0,0,.8);pointer-events:none}
+.p7-moldura::before{content:"";position:absolute;left:50%;top:3%;width:30%;height:3.2%;translate:-50% 0;border-radius:99px;background:#050505}
+.p7-intro{position:absolute;left:clamp(22px,7vw,110px);top:50%;translate:0 -50%;max-width:30vw;z-index:3}
+.p7-intro b{display:block;font-size:clamp(38px,5.4vw,78px);line-height:.95;letter-spacing:-.04em;background:var(--prata,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.p7-intro span{display:block;margin-top:14px;color:#a9a49c;font-size:clamp(14px,1.2vw,17px)}
+.p7-cab{position:absolute;left:0;right:0;top:clamp(84px,13vh,140px);text-align:center;z-index:3;padding:0 22px;pointer-events:none}
+.p7-cab h2{font-size:clamp(38px,6.2vw,92px);line-height:.96;letter-spacing:-.045em;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.p7-cab h2 em{display:block}
+.p7-cab p{margin:16px auto 0;max-width:46ch;color:#cfc9c0;font-size:clamp(14px,1.25vw,17px);text-shadow:0 2px 12px rgba(0,0,0,.9)}
+.p7-veu{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(11,11,12,.9) 0,rgba(11,11,12,.45) 22%,rgba(11,11,12,0) 38%),radial-gradient(120% 80% at 50% 100%,transparent 55%,rgba(11,11,12,.85))}
+@media (max-width:700px){
+  .p7-intro{left:22px;right:22px;top:auto;bottom:128px;translate:none;max-width:none;text-align:center}
+  .p7-intro b{font-size:44px}
+  .p7-cab{top:78px}
+}
+@media (prefers-reduced-motion:reduce){.p7-t>video{display:none}}

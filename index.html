@@ -1,158 +1,925 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JGA Serviços de I.A: vídeo, site e atendimento com IA para empresas de todo o Brasil</title>
-<meta name="description" content="Vídeo, imagem, áudio, site e agentes de IA para a sua empresa. Veja estilos de vídeo em movimento e peça o seu pelo WhatsApp.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="assets/css/home.css?v=1794098653">
-<script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "JGA Serviços de I.A", "description": "Vídeo, imagem, áudio, sites, conteúdo, anúncios e agentes de IA para empresas de todo o Brasil.", "url": "https://gojira1998.github.io/jga-site", "telephone": "+55 31 99823-4864", "email": "joaogabriel.alves.1@hotmail.com", "areaServed": "BR", "address": {"@type": "PostalAddress", "addressLocality": "Sete Lagoas", "addressRegion": "MG", "addressCountry": "BR"}, "image": "https://gojira1998.github.io/jga-site/assets/img/icon.svg"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto custa?", "acceptedAnswer": {"@type": "Answer", "text": "Cada proposta é montada sob medida depois de entender o que você precisa, por isso não existe pacote fechado com preço fixo. Na conversa inicial você já sai com escopo, prazo e investimento definidos, sem letra miúda."}}, {"@type": "Question", "name": "Quanto tempo demora?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do serviço: uma peça pontual (carrossel, imagem) sai em poucos dias; um site institucional simples fica pronto em 1 a 2 semanas; sistemas mais robustos, como CRM, ERP e agente de IA, variam conforme a complexidade. O prazo exato já vem definido na proposta."}}, {"@type": "Question", "name": "Quem fica dono do site, domínio e sistema?", "acceptedAnswer": {"@type": "Answer", "text": "Você. Site, domínio e hospedagem ficam registrados no seu nome. A gente configura tudo e te entrega o acesso completo. Criamos um usuário separado só pra manutenção, mas o seu tem controle total e pode trocar a senha quando quiser."}}, {"@type": "Question", "name": "Como funciona o pagamento?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente 50% no início e 50% na entrega, pra projetos pontuais. Serviços recorrentes, como agente de IA, anúncios e conteúdo, são cobrados mensalmente. Tudo combinado por escrito antes de começar."}}, {"@type": "Question", "name": "Já tenho site ou Instagram, ainda faz sentido contratar?", "acceptedAnswer": {"@type": "Answer", "text": "Faz. Muita empresa já tem alguma presença mas sem estrutura: site que não converte, Instagram parado, atendimento manual. A gente entra exatamente nesse ponto: ajusta o que já existe ou substitui só o que não funciona, sem jogar fora o que já é seu."}}, {"@type": "Question", "name": "Preciso entender de tecnologia pra trabalhar com vocês?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Você explica o que precisa e a gente cuida da parte técnica, entregando pronto pra usar. E se quiser aprender a mexer você mesmo depois, oferecemos mentoria pra isso."}}, {"@type": "Question", "name": "Vocês atendem fora de Sete Lagoas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Atendemos empresas de todo o Brasil, e a conversa toda acontece pelo WhatsApp."}}]}</script>
+<title>JGA Serviços de I.A | Vídeo, site e atendimento com IA</title>
+<meta name="description" content="A JGA faz o vídeo, o site e o atendimento com IA da sua empresa. Você acompanha e aprova pelo WhatsApp. Atendimento em todo o Brasil.">
+<link rel="icon" href="a/img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direto e técnico, como a JGA fala com o dono de negócio.
+   IDEA: a página é o próprio serviço rodando: conversa, site, vídeo e relatório acontecendo na frente da pessoa.
+   PICTURE: telas de verdade (celular, navegador, vídeo em camadas) com trabalhos reais da JGA.
+   COLOUR and TYPE: papel #F6F5F3, tinta #1F1F1F, chão #151515, laranja do logo #E5781B; IBM Plex Sans + Plex Serif itálico.
+   LAYOUT: blocos largos alternando papel e chão; uma simulação presa na rolagem no meio. */
+:root{
+  --papel:#F6F5F3; --papel-2:#ECEAE5; --tinta:#1F1F1F; --suave:#55524E; --linha:#DCD8D1;
+  --chao:#151515; --chao-2:#1F1F1F; --chao-3:#2A2A2A; --luz:#F6F5F3; --luz-suave:#B8B3AB;
+  --laranja:#E5781B; --laranja-2:#F28C28; --ok:#2FA35B; --wa:#DCF8C6;
+  --r:10px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:var(--tinta);background:var(--papel);overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,80px)}
+h2{font-size:clamp(32px,4.4vw,54px)}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+em{font-family:"IBM Plex Serif",serif;font-style:italic;font-weight:500;color:var(--laranja);letter-spacing:-.01em}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--suave);max-width:56ch}
+.chao .lead{color:var(--luz-suave)}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:12px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--suave);margin-bottom:18px}
+.etiqueta::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--laranja)}
+.chao .etiqueta{color:var(--luz-suave)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:17px;text-decoration:none;padding:15px 22px;border-radius:8px;transition:transform .15s var(--ease),background .15s}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--laranja);color:#fff}
+.btn-wa:hover{background:#cf6912}
+.btn-wa svg{width:20px;height:20px}
+.btn-linha{border:1.5px solid var(--tinta);color:var(--tinta)}
+.btn-linha:hover{background:var(--tinta);color:var(--papel)}
+.chao .btn-linha{border-color:var(--luz);color:var(--luz)}
+.chao .btn-linha:hover{background:var(--luz);color:var(--chao)}
+
+/* ---------- topo ---------- */
+.topo{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+.topo.solido{background:rgba(246,245,243,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--linha)}
+.topo .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.topo .logo img{height:40px;width:auto}
+.topo nav{display:flex;gap:2px;margin-left:auto}
+.topo nav a{font-size:15px;font-weight:500;text-decoration:none;padding:8px 12px;border-radius:6px}
+.topo nav a:hover{background:var(--papel-2)}
+.topo .btn{padding:10px 16px;font-size:15px}
+@media (max-width:900px){.topo nav{display:none}.topo .btn{margin-left:auto}}
+
+
+/* ---------- abertura com prisma ---------- */
+.h1{font-size:clamp(40px,5.4vw,72px)}
+.prisma{position:relative;height:100vh;min-height:640px;background:#0B0B0C;color:var(--luz);overflow:hidden}
+.prisma canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.prisma-texto{position:absolute;left:max(20px,calc((100% - 1200px)/2));top:118px;width:min(560px,90%);z-index:2}
+.prisma h1{font-size:clamp(40px,5vw,74px)}
+.prisma .lead{color:#B8B3AB;margin:22px 0 30px;max-width:46ch}
+.prisma .etiqueta{color:#B8B3AB}
+.prisma .btn-linha{border-color:#F6F5F3;color:#F6F5F3}
+.prisma .btn-linha:hover{background:#F6F5F3;color:#111}
+.raio-rot{position:absolute;z-index:2;transform:translateY(-50%);opacity:0;line-height:1.25;pointer-events:none;max-width:230px}
+.raio-rot b{display:block;font-size:20px;letter-spacing:-.01em}
+.raio-rot span{font-size:14px;color:#B8B3AB}
+.r-entra{text-align:left}
+.r-entra b{font-size:15px;color:#B8B3AB;font-weight:500}
+.r-entra span{font-family:"IBM Plex Serif",serif;font-style:italic;font-size:17px;color:#F6F5F3}
+.rolar{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;color:#8F8A82;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2}
+.rolar i{width:1px;height:38px;background:linear-gradient(#8F8A82,transparent);animation:desce 1.8s ease-in-out infinite}
+@keyframes desce{0%{transform:scaleY(0);transform-origin:0 0}50%{transform:scaleY(1);transform-origin:0 0}51%{transform-origin:0 100%}100%{transform:scaleY(0);transform-origin:0 100%}}
+.topo.escuro .logo img{content:url(a/img/logo-lockup-dark.svg)}
+.topo.escuro nav a{color:#E9E5DE}
+.topo.escuro.solido{background:rgba(11,11,12,.82);box-shadow:none}
+.topo.escuro nav a:hover{background:rgba(255,255,255,.08)}
+@media (max-width:900px){
+  .prisma{height:auto;min-height:0;padding:104px 0 0;display:flex;flex-direction:column}
+  .prisma canvas{order:2}
+  .prisma-texto{position:relative;left:auto;top:auto;width:auto;margin:0 20px}
+  .prisma canvas{position:relative;height:440px;margin-top:10px}
+  .raio-rot{max-width:150px}
+  .raio-rot b{font-size:16px}.raio-rot span{font-size:12px}
+  .rolar{display:none}
+}
+@media (prefers-reduced-motion:reduce){.rolar i{animation:none}}
+
+/* ---------- capitulos de cinema ---------- */
+.cap{position:relative;height:220vh;background:#0B0B0C;color:#F6F5F3}
+.cap-palco{position:sticky;top:0;height:100vh;overflow:hidden}
+.cap-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.cap-veu{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,9,.78) 0%,rgba(8,8,9,.35) 45%,rgba(8,8,9,0) 70%),linear-gradient(0deg,rgba(8,8,9,.65),rgba(8,8,9,0) 40%)}
+.cap-dir .cap-veu{background:linear-gradient(270deg,rgba(8,8,9,.78) 0%,rgba(8,8,9,.35) 45%,rgba(8,8,9,0) 70%),linear-gradient(0deg,rgba(8,8,9,.65),rgba(8,8,9,0) 40%)}
+.cap-txt{position:absolute;left:0;right:0;bottom:12vh}
+.cap-dir .cap-txt{text-align:right}
+.cap h1,.cap h2{font-weight:300;font-size:clamp(46px,7.4vw,112px);line-height:.98;letter-spacing:-.035em;max-width:13ch}
+.cap-dir h2{margin-left:auto}
+.cap h1 em,.cap h2 em{font-weight:500;color:#F6F5F3}
+.cap .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.cap .ln>span{display:inline-block}
+.cap-sub{margin-top:22px;font-size:clamp(16px,1.4vw,19px);color:#D9D4CC;max-width:44ch}
+.cap-dir .cap-sub{margin-left:auto}
+.cap-txt .btn{margin-top:28px}
+.cap-cont{position:absolute;right:max(20px,calc((100% - 1200px)/2));top:96px;font:500 12px/1 "IBM Plex Mono",monospace;color:#B8B3AB;letter-spacing:.08em}
+@media (max-width:900px){.cap{height:auto}.cap-palco{position:relative;height:88vh;min-height:560px}.cap-txt{bottom:8vh}.cap h1,.cap h2{font-size:clamp(40px,11vw,60px)}}
+/* ---------- hero ---------- */
+.hero{padding:110px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .lead{margin:24px 0 32px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.garantias{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;list-style:none;font-size:15px;color:var(--suave)}
+.garantias li{display:flex;gap:8px;align-items:center}
+.garantias li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/11px no-repeat}
+.cena{position:relative;height:540px}
+.note{position:absolute;left:0;top:30px;width:88%;border-radius:12px;background:#0E0E0E;padding:10px 10px 14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+.note .barra-nav{display:flex;gap:6px;align-items:center;padding:0 4px 8px}
+.note .barra-nav i{width:9px;height:9px;border-radius:50%;background:#444}
+.note .barra-nav span{margin-left:10px;flex:1;background:#262626;color:#9a958d;border-radius:5px;padding:3px 10px;font-size:11px}
+.note .tela{aspect-ratio:3/2;overflow:hidden;border-radius:6px;background:#222}
+.note .tela img{width:100%;height:100%;object-fit:cover;transform-origin:50% 0}
+.cel{position:absolute;right:0;bottom:0;width:250px;aspect-ratio:9/18.5;border-radius:34px;background:#0E0E0E;padding:9px;box-shadow:0 30px 60px -18px rgba(0,0,0,.45)}
+.cel .tela{height:100%;border-radius:26px;overflow:hidden;background:#EFE7DD;display:flex;flex-direction:column}
+.wa-topo{background:#075E54;color:#fff;padding:26px 12px 10px;display:flex;gap:9px;align-items:center;font-size:13px;line-height:1.2}
+.wa-topo .av{width:30px;height:30px;border-radius:50%;background:var(--papel) url(a/img/icon.svg) center/70% no-repeat;flex:none}
+.wa-topo b{display:block;font-size:14px}
+.wa-topo small{opacity:.8}
+.wa-corpo{flex:1;padding:10px 9px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden}
+.bal{max-width:86%;font-size:12.5px;line-height:1.35;padding:6px 9px 14px;border-radius:9px;background:#fff;position:relative;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.bal.eu{align-self:flex-end;background:var(--wa)}
+.bal .h{position:absolute;right:7px;bottom:2px;font-size:9.5px;color:#8a8a8a}
+.bal.eu .h::after{content:" ✓✓";color:#34B7F1}
+.digit{align-self:flex-start;background:#fff;border-radius:9px;padding:8px 10px;display:flex;gap:3px}
+.digit i{width:6px;height:6px;border-radius:50%;background:#aaa;animation:pul 1s infinite}
+.digit i:nth-child(2){animation-delay:.15s}.digit i:nth-child(3){animation-delay:.3s}
+@keyframes pul{50%{transform:translateY(-3px);background:#777}}
+.toast{position:absolute;display:flex;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:10px 14px 10px 10px;box-shadow:0 14px 34px -10px rgba(0,0,0,.28);font-size:13px;line-height:1.3;z-index:3}
+.toast .ic{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#fff;flex:none;font-weight:700;font-size:14px}
+.toast b{display:block;font-size:12px;color:var(--suave);font-weight:500}
+.t1{left:-28px;top:0}.t1 .ic{background:var(--laranja)}
+.t2{left:10%;bottom:26px}.t2 .ic{background:var(--ok)}
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .cena{height:auto;aspect-ratio:1/1.02;max-width:520px;width:100%;margin-inline:auto}
+  .cel{width:44%}
+  .t1{left:0}
+}
+
+/* leque de trabalhos */
+.leque{position:relative;overflow-x:clip;height:420px;margin-top:40px;perspective:1400px}
+.leque-item{position:absolute;left:50%;bottom:0;width:200px;margin-left:-100px;transform:translateX(var(--x)) translateY(var(--y)) rotate(var(--r));transform-origin:50% 120%}
+.leque-card{display:block;border-radius:12px;overflow:hidden;background:#111;box-shadow:0 24px 40px -18px rgba(0,0,0,.45);text-decoration:none}
+.leque-card .face{transition:transform .35s var(--ease)}
+.leque-item:hover .face{transform:translateY(-18px) scale(1.03)}
+.leque-card img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.leque-card .tag{position:absolute;left:10px;top:10px;background:rgba(21,21,21,.82);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:6px}
+@media (max-width:700px){.leque{height:300px}.leque-item{width:130px;margin-left:-65px}}
+
+/* faixa de nichos */
+.faixa{background:var(--laranja);color:#fff;overflow:hidden;margin-top:-40px;position:relative;z-index:2}
+.faixa-trilho{display:flex;width:max-content;animation:correr 40s linear infinite}
+.faixa-trilho span{font-weight:600;font-size:19px;padding:16px 0;white-space:nowrap;display:flex;align-items:center}
+.faixa-trilho span::after{content:"✦";margin:0 26px;font-size:13px;opacity:.8}
+@keyframes correr{to{transform:translateX(-50%)}}
+
+/* blocos */
+section{position:relative}
+.bloco{padding:clamp(80px,10vw,130px) 0}
+.chao{background:var(--chao);color:var(--luz)}
+.cab{max-width:760px;margin-bottom:54px}
+.cab .lead{margin-top:18px}
+
+/* exemplo antes e depois */
+.historia{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center}
+.quadro{background:#fff;border:1px solid var(--linha);border-radius:16px;overflow:hidden}
+.quadro .topo-q{position:relative;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.antes .topo-q{background:linear-gradient(160deg,#2A2D3A,#121318)}
+.depois .topo-q{background:linear-gradient(160deg,#FCE7D2,#F6F5F3)}
+.bloqueio{width:72%;display:flex;flex-direction:column;gap:8px}
+.hora{font-weight:300;font-size:46px;line-height:1;text-align:center;margin-bottom:10px;font-family:"IBM Plex Sans";letter-spacing:-.03em}
+.antes .hora{color:#fff}
+.notif{display:flex;gap:9px;align-items:center;background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(6px);border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.3}
+.depois .notif{background:#fff;color:var(--tinta);box-shadow:0 6px 18px -8px rgba(0,0,0,.2)}
+.notif .ic{width:26px;height:26px;border-radius:7px;flex:none;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff}
+.notif b{display:block;font-size:11px;opacity:.75;font-weight:500}
+.ic.wa{background:#25D366}.ic.ig{background:linear-gradient(135deg,#F58529,#DD2A7B,#8134AF)}.ic.g{background:#4285F4}.ic.ag{background:var(--laranja)}.ic.cal{background:#E53935}.ic.web{background:#1F1F1F}
+.quadro .txt{padding:20px 22px 24px}
+.quadro h3 em{font-size:1.05em}
+.quadro p{color:var(--suave);font-size:16px;margin-top:6px}
+.pendentes{position:absolute;right:12px;top:12px;background:#E53935;color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:3px 10px}
+.depois .pendentes{background:var(--ok)}
+.chave{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;width:120px}
+.chave .trilho{width:72px;height:40px;border-radius:999px;background:#CFCAC2;position:relative;transition:background .4s}
+.chave .bola{position:absolute;left:4px;top:4px;width:32px;height:32px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .4s var(--ease)}
+.chave.on .trilho{background:var(--laranja)}
+.chave.on .bola{transform:translateX(32px)}
+.chave b{font-size:14px}
+.chave div{line-height:1.35}
+.chave span{font-size:12px;color:var(--suave)}
+.nota-ex{margin-top:22px;font-size:14px;color:var(--suave)}
+@media (max-width:900px){.quadro .topo-q{aspect-ratio:auto;padding:54px 0 26px}.historia{grid-template-columns:1fr}.chave{flex-direction:row;width:auto;justify-self:center}}
+
+/* simulacao presa na rolagem */
+.sim-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;min-height:100vh;padding:90px 0}
+.passos{list-style:none;display:grid;gap:6px;margin-top:30px}
+.passos li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 16px;border-radius:10px;color:var(--luz-suave);transition:background .3s,color .3s}
+.passos li .n{width:28px;height:28px;border-radius:50%;border:1.5px solid #555;display:grid;place-items:center;font-size:13px;font-weight:600;transition:all .3s}
+.passos li b{display:block;color:var(--luz);font-size:17px}
+.passos li p{font-size:15px;margin-top:2px}
+.passos li.ativo{background:var(--chao-2);color:#D9D4CC}
+.passos li.ativo .n{background:var(--laranja);border-color:var(--laranja);color:#fff}
+.palco{position:relative;height:580px;border-radius:18px;background:radial-gradient(120% 90% at 70% 10%,#2b2622,#151515 60%);border:1px solid #2A2A2A;overflow:hidden}
+.cenaS{position:absolute;inset:0;display:grid;place-items:center;padding:30px}
+.cenaS .rot{position:absolute;left:22px;top:18px;font-size:13px;color:var(--luz-suave)}
+/* cena 1: whatsapp grande */
+.wa-grande{width:min(360px,100%);height:480px;border-radius:22px;overflow:hidden;background:#EFE7DD;display:flex;flex-direction:column;box-shadow:0 30px 60px -20px #000}
+.wa-grande .wa-topo{padding-top:14px}
+.wa-grande .bal{font-size:14px}
+/* cena 2: navegador com formulario */
+.nav-mock{width:min(470px,100%);border-radius:12px;overflow:hidden;background:#fff;color:var(--tinta);box-shadow:0 30px 60px -20px #000}
+.nav-mock .barra-nav{background:#E9E6E0;display:flex;gap:6px;align-items:center;padding:9px 12px}
+.nav-mock .barra-nav i{width:9px;height:9px;border-radius:50%;background:#C9C4BB}
+.nav-mock .barra-nav span{margin-left:8px;flex:1;background:#fff;border-radius:5px;padding:3px 10px;font-size:11px;color:#777}
+.form{padding:24px 26px 28px;display:grid;gap:12px}
+.form h4{font-size:20px;letter-spacing:-.01em}
+.campo{border:1px solid #D9D5CE;border-radius:8px;padding:9px 12px;font-size:14px;min-height:42px}
+.campo small{display:block;font-size:11px;color:#8a857e}
+.campo span::after{content:"|";color:var(--laranja);animation:pisca 1s steps(1) infinite;margin-left:1px}
+@keyframes pisca{50%{opacity:0}}
+.enviar{background:var(--laranja);color:#fff;border-radius:8px;padding:11px;text-align:center;font-weight:600}
+.toast-sim{position:absolute;right:26px;top:26px;background:#fff;color:var(--tinta);border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:13px;box-shadow:0 14px 30px -10px #000;max-width:270px}
+.toast-sim .ic{width:32px;height:32px;border-radius:8px;background:var(--ok);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.toast-sim b{display:block}
+/* cena 3: video em camadas */
+.arte-cena{perspective:1300px;width:100%;height:100%;display:grid;place-items:center}
+.arte{position:relative;width:270px;aspect-ratio:9/16;transform-style:preserve-3d}
+.camada{position:absolute;inset:0;border-radius:14px;overflow:hidden}
+.camada.c1{background:linear-gradient(180deg,#232323,#0d0d0d)}
+.camada.c2{inset:20% 6% 36% 6%;border-radius:12px}
+.camada.c2 img{width:100%;height:100%;object-fit:cover}
+.camada.c3{inset:auto 7% 15% 7%;height:auto;color:#fff;font-weight:700;font-size:25px;line-height:1.02;text-transform:uppercase;letter-spacing:-.01em;overflow:visible}
+.camada.c3 span{color:#3BE07A}
+.camada.c4{inset:4% 22% auto 22%;height:auto;border:1.5px solid #fff;color:#fff;font-family:"IBM Plex Mono";font-size:12px;letter-spacing:.2em;text-align:center;padding:5px 0;border-radius:3px}
+.camada .nome{position:absolute;right:-118px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--luz-suave);white-space:nowrap;display:flex;align-items:center;gap:6px}
+.camada .nome::before{content:"";width:40px;height:1px;background:#666}
+.pronto{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);background:var(--ok);color:#fff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
+/* cena 4: relatorio */
+.relat{width:min(460px,100%);background:#fff;color:var(--tinta);border-radius:14px;padding:24px 26px;box-shadow:0 30px 60px -20px #000}
+.relat h4{font-size:19px}
+.relat .sub{font-size:13px;color:var(--suave);margin-bottom:18px}
+.lin{display:grid;grid-template-columns:1fr 54px;gap:12px;align-items:center;margin-top:14px;font-size:14px}
+.lin .bar{grid-column:1/-1;height:10px;border-radius:5px;background:#EEEAE4;overflow:hidden}
+.lin .bar i{display:block;height:100%;width:0;background:var(--laranja);border-radius:5px}
+.lin b{text-align:right;font-variant-numeric:tabular-nums}
+.ilus{margin-top:16px;font-size:12px;color:#8a857e}
+@media (max-width:900px){
+  .sim-grid{grid-template-columns:1fr;min-height:0;gap:30px;padding:0}
+  .palco{height:auto;background:none;border:0;overflow:visible;display:grid;gap:26px}
+  .cenaS{position:relative;inset:auto;min-height:520px;border-radius:18px;background:radial-gradient(120% 90% at 70% 10%,#2b2622,#151515 60%);border:1px solid #2A2A2A}
+  .camada .nome{display:none}
+}
+
+/* estilos */
+.estilos{display:grid;grid-template-columns:1fr 340px;gap:60px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tab{border:1.5px solid var(--linha);border-radius:8px;padding:10px 16px;font-weight:600;font-size:15px;transition:all .2s}
+.tab:hover{border-color:var(--tinta)}
+.tab[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+.cel-estilo{width:300px;justify-self:center;aspect-ratio:9/19;border-radius:40px;background:#0E0E0E;padding:10px;box-shadow:0 30px 70px -24px rgba(0,0,0,.5);perspective:900px}
+.cel-estilo video{width:100%;height:100%;object-fit:cover;border-radius:31px;background:#000}
+@media (max-width:900px){.estilos{grid-template-columns:1fr}.cel-estilo{width:min(280px,80vw)}}
+
+/* servicos */
+.servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.serv{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:28px 26px 26px;display:flex;flex-direction:column}
+.serv .num{font-family:"IBM Plex Serif";font-style:italic;font-size:42px;line-height:1;color:var(--laranja)}
+.serv h3{margin:14px 0 8px}
+.serv p{color:var(--suave);font-size:15.5px}
+.serv ul{list-style:none;margin-top:18px;border-top:1px solid var(--linha)}
+.serv li a{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--linha);text-decoration:none;font-weight:500;font-size:15.5px}
+.serv li a::after{content:"";width:8px;height:8px;border-top:2px solid var(--laranja);border-right:2px solid var(--laranja);transform:rotate(45deg);transition:transform .2s}
+.serv li a:hover::after{transform:translateX(4px) rotate(45deg)}
+@media (max-width:900px){.servicos{grid-template-columns:1fr}}
+
+/* trabalhos no ar */
+.trab{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.site{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--chao-2);border:1px solid #2c2c2c}
+.site .shot{aspect-ratio:3/2;overflow:hidden}
+.site .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
+.site:hover .shot img{transform:scale(1.06)}
+.site .txt{padding:18px 20px 22px}
+.site small{font-size:13px;color:var(--laranja);font-weight:600}
+.site h3{margin:6px 0 6px;color:var(--luz)}
+.site p{font-size:15px;color:var(--luz-suave)}
+.site .ver{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:var(--luz);border-bottom:1.5px solid var(--laranja)}
+@media (max-width:900px){.trab{grid-template-columns:1fr}}
+
+
+/* canais */
+.canais-cab{margin-top:80px;max-width:640px}
+.canais-cab h3{font-size:26px;color:var(--luz)}
+.canais-cab p{color:var(--luz-suave);margin-top:8px}
+.canais{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.canal{display:flex;flex-direction:column;text-decoration:none;background:var(--chao-2);border:1px solid #2c2c2c;border-radius:14px;overflow:hidden;transition:border-color .2s}
+.canal .thumbs{position:relative;aspect-ratio:16/9;overflow:hidden}
+.canal .thumbs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),opacity .5s}
+.canal .thumbs img+img{opacity:0}
+.canal:hover .thumbs img{transform:scale(1.05)}
+.canal .txt{display:flex;gap:12px;align-items:center;padding:16px 18px 6px}
+.canal .av{width:44px;height:44px;border-radius:50%;background:#333 center/cover;flex:none}
+.canal b{display:block;color:var(--luz);font-size:17px}
+.canal small{color:var(--luz-suave);font-size:13.5px}
+.canal .prova{padding:6px 18px 20px;color:var(--luz-suave);font-size:14.5px}
+.canal .prova strong{color:var(--laranja-2)}
+@media (max-width:900px){.canais{grid-template-columns:1fr}}
+/* parede de videos */
+.parede-cena{perspective:1600px;margin-top:70px}
+.parede{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;transform-origin:50% 100%}
+.vid{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:9/16;background:#000;cursor:pointer}
+.vid.l{aspect-ratio:auto;grid-column:span 2}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.vid:hover img{transform:scale(1.05)}
+.vid .play{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center}
+.vid .play::before{content:"";border-left:12px solid var(--tinta);border-block:8px solid transparent;margin-left:3px}
+@media (max-width:900px){.parede{grid-template-columns:repeat(2,1fr)}.vid.l{grid-column:span 2}}
+
+/* pra quem */
+.quem{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+.lista{border-radius:14px;padding:28px 30px}
+.lista.sim{background:#fff;border:1px solid var(--linha)}
+.lista.nao{background:var(--papel-2)}
+.lista h3{margin-bottom:16px}
+.lista ul{list-style:none;display:grid;gap:13px}
+.lista li{display:grid;grid-template-columns:22px 1fr;gap:12px}
+.lista li::before{content:"";width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/13px no-repeat}
+.lista.nao li::before{background:#9A948B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' stroke='white' stroke-width='3'/%3E%3C/svg%3E") center/11px no-repeat}
+@media (max-width:900px){.quem{grid-template-columns:1fr}}
+
+/* como funciona */
+.linha-tempo{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;list-style:none;padding-top:44px}
+.linha-tempo .trilho{position:absolute;left:14px;right:14px;top:13px;height:2px;background:#333}
+.linha-tempo .trilho i{position:absolute;inset:0;background:var(--laranja);transform-origin:0 50%;transform:scaleX(0)}
+.etapa{position:relative}
+.etapa::before{content:"";position:absolute;left:6px;top:-39px;width:16px;height:16px;border-radius:50%;background:var(--chao);border:2px solid #555;transition:all .3s}
+.etapa.on::before{background:var(--laranja);border-color:var(--laranja);box-shadow:0 0 0 6px rgba(229,120,27,.2)}
+.etapa .n{font-family:"IBM Plex Serif";font-style:italic;color:var(--laranja);font-size:30px;line-height:1}
+.etapa h3{font-size:17px;margin:8px 0 6px;color:var(--luz)}
+.etapa p{font-size:14.5px;color:var(--luz-suave)}
+@media (max-width:900px){
+  .linha-tempo{grid-template-columns:1fr;padding:0 0 0 40px;gap:26px}
+  .linha-tempo .trilho{left:13px;right:auto;top:6px;bottom:6px;width:2px;height:auto}
+  .linha-tempo .trilho i{transform-origin:50% 0;transform:scaleY(0)}
+  .etapa::before{left:-35px;top:4px}
+}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:80px;border-top:1px solid #333;padding-top:44px}
+.numeros div{font-size:15px;color:var(--luz-suave)}
+.numeros b{display:block;font-size:clamp(46px,6vw,72px);line-height:1;color:var(--luz);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+@media (max-width:600px){.numeros{grid-template-columns:1fr}}
+
+/* quem faz */
+.autor{display:grid;grid-template-columns:380px 1fr;gap:64px;align-items:center}
+.foto{position:relative;width:340px;aspect-ratio:1;justify-self:center}
+.foto .disco{position:absolute;inset:0;border-radius:50%;background:var(--laranja)}
+.foto img{position:absolute;inset:6%;width:88%;height:88%;border-radius:50%;object-fit:cover}
+.autor p{color:var(--suave);margin-top:14px;max-width:60ch}
+.compromissos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.compromissos div{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--suave)}
+.compromissos b{display:block;color:var(--tinta);font-size:16px;margin-bottom:4px}
+@media (max-width:900px){.autor{grid-template-columns:1fr;gap:36px}.foto{width:260px}.compromissos{grid-template-columns:1fr}}
+
+/* perguntas */
+.faq{max-width:860px;border-top:1px solid var(--linha)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 48px 22px 0;font-weight:600;font-size:19px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--laranja);border-bottom:2px solid var(--laranja);transform:translateY(-70%) rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq p{padding:0 0 22px;color:var(--suave);max-width:68ch}
+
+/* fechamento */
+.fim{text-align:center;padding:clamp(100px,12vw,160px) 0;overflow:hidden}
+.fim .hora-g{font-size:clamp(64px,11vw,150px);font-weight:700;line-height:.95;letter-spacing:-.04em;color:var(--laranja)}
+.fim h2{margin-top:14px}
+.fim .lead{margin:20px auto 34px}
+.fim .acoes{justify-content:center}
+.brilho{position:absolute;left:50%;top:40%;width:900px;height:600px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(229,120,27,.22),transparent);pointer-events:none}
+footer{background:#0E0E0E;color:#8F8A82;font-size:14px;padding:30px 0 120px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+
+/* barra fixa */
+.barra{position:fixed;left:50%;bottom:16px;z-index:45;transform:translate(-50%,150%);display:flex;align-items:center;gap:14px;background:var(--chao);color:var(--luz);border-radius:12px;padding:8px 8px 8px 16px;width:min(560px,calc(100% - 24px));box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transition:transform .45s var(--ease)}
+.barra.on{transform:translate(-50%,0)}
+.barra .t{line-height:1.25;font-size:14px}
+.barra .t b{display:block;font-size:15px}
+.barra .btn{margin-left:auto;padding:11px 16px;font-size:15px;white-space:nowrap}
+@media (min-width:901px){.barra{left:auto;right:20px;width:400px;transform:translateY(150%)}.barra.on{transform:none}}
+
+/* player */
+.player{position:fixed;inset:0;z-index:60;background:rgba(10,10,10,.9);display:none;place-items:center;padding:20px}
+.player.on{display:grid}
+.player video{max-height:86vh;max-width:min(92vw,1100px);border-radius:14px;background:#000}
+.player .fechar{position:absolute;top:18px;right:18px;background:#fff;color:var(--tinta);font-weight:600;border-radius:8px;padding:10px 16px}
+
+@media (prefers-reduced-motion:reduce){.faixa-trilho,.digit i,.campo span::after{animation:none}}
+</style>
+<link rel="stylesheet" href="a/v5.css">
+<link rel="stylesheet" href="a/fabrica.css">
+<link rel="stylesheet" href="a/v6.css">
+<link rel="stylesheet" href="a/v7.css">
 </head>
 <body>
-<a class="pular" href="#servicos">Pular para os serviços</a>
-<main>
 
-<header class="nav-vidro">
-  <div class="nav-in">
-    <a class="nav-marca" href="#" aria-label="JGA Serviços de I.A, topo da página"><img src="assets/img/logo-lockup-dark.svg" alt="JGA Serviços de I.A" height="26"></a>
-    <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#mais">Estilos</a><a href="#processo">Como funciona</a><a href="blog/index.html">Blog</a><a href="#faq">Dúvidas</a></nav>
-    <a class="nav-botao" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta</a>
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="JGA Serviços de I.A, início"><img src="a/img/logo-lockup.svg" alt="JGA" width="150" height="40"></a>
+    <nav aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#fabrica">Funcionando</a>
+      <a href="#estilos">Estilos</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#perguntas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta</a>
   </div>
 </header>
 
-<section class="folha" aria-label="Amostras de vídeo">
-<div class="colunas">
-<div class="coluna c1">
-<button class="quadro" type="button" data-estilo="destaque-checagem-farmacia" data-o="v" data-b="0" aria-label="Ver o vídeo Checagem"><img src="assets/frames/destaque-checagem-farmacia-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Checagem</span></button>
-<button class="quadro" type="button" data-estilo="destaque-dashboard-terminal" data-o="v" data-b="3" aria-label="Ver o vídeo Dashboard e terminal"><img src="assets/frames/destaque-dashboard-terminal-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Dashboard e terminal</span></button>
-<button class="quadro" type="button" data-estilo="destaque-pixel-art" data-o="v" data-b="6" aria-label="Ver o vídeo Pixel art"><img src="assets/frames/destaque-pixel-art-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Pixel art</span></button>
-<button class="quadro" type="button" data-estilo="destaque-debate-8bits" data-o="v" data-b="2" aria-label="Ver o vídeo Debate em 8 bits"><img src="assets/frames/destaque-debate-8bits-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate em 8 bits</span></button>
-<button class="quadro" type="button" data-estilo="destaque-multiplano-noir" data-o="h" data-b="0" aria-label="Ver o vídeo Multiplano noir"><img src="assets/frames/destaque-multiplano-noir-1.jpg" width="640" height="360" alt="" decoding="async"><span class="faixa">Multiplano noir</span></button>
-</div>
-<div class="coluna c2">
-<button class="quadro" type="button" data-estilo="destaque-debate-8bits" data-o="v" data-b="2" aria-label="Ver o vídeo Debate em 8 bits"><img src="assets/frames/destaque-debate-8bits-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate em 8 bits</span></button>
-<button class="quadro" type="button" data-estilo="destaque-tipografia-cinetica" data-o="v" data-b="5" aria-label="Ver o vídeo Tipografia cinética"><img src="assets/frames/destaque-tipografia-cinetica-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Tipografia cinética</span></button>
-<button class="quadro" type="button" data-estilo="destaque-editorial-carimbo" data-o="h" data-b="1" aria-label="Ver o vídeo Editorial com carimbos"><img src="assets/frames/destaque-editorial-carimbo-1.jpg" width="640" height="360" alt="" decoding="async"><span class="faixa">Editorial com carimbos</span></button>
-<button class="quadro" type="button" data-estilo="destaque-ugc-cru" data-o="v" data-b="4" aria-label="Ver o vídeo UGC cru"><img src="assets/frames/destaque-ugc-cru-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">UGC cru</span></button>
-<button class="quadro" type="button" data-estilo="destaque-checagem-farmacia" data-o="v" data-b="0" aria-label="Ver o vídeo Checagem"><img src="assets/frames/destaque-checagem-farmacia-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Checagem</span></button>
-</div>
-<div class="coluna c3">
-<button class="quadro" type="button" data-estilo="destaque-multiplano-noir" data-o="h" data-b="0" aria-label="Ver o vídeo Multiplano noir"><img src="assets/frames/destaque-multiplano-noir-1.jpg" width="640" height="360" alt="" decoding="async"><span class="faixa">Multiplano noir</span></button>
-<button class="quadro" type="button" data-estilo="destaque-checagem-farmacia" data-o="v" data-b="0" aria-label="Ver o vídeo Checagem"><img src="assets/frames/destaque-checagem-farmacia-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Checagem</span></button>
-<button class="quadro" type="button" data-estilo="destaque-dashboard-terminal" data-o="v" data-b="3" aria-label="Ver o vídeo Dashboard e terminal"><img src="assets/frames/destaque-dashboard-terminal-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Dashboard e terminal</span></button>
-<button class="quadro" type="button" data-estilo="destaque-pixel-art" data-o="v" data-b="6" aria-label="Ver o vídeo Pixel art"><img src="assets/frames/destaque-pixel-art-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Pixel art</span></button>
-<button class="quadro" type="button" data-estilo="destaque-multiplano-noir" data-o="h" data-b="0" aria-label="Ver o vídeo Multiplano noir"><img src="assets/frames/destaque-multiplano-noir-1.jpg" width="640" height="360" alt="" decoding="async"><span class="faixa">Multiplano noir</span></button>
-</div>
-<div class="coluna c4">
-<button class="quadro" type="button" data-estilo="destaque-pixel-art" data-o="v" data-b="6" aria-label="Ver o vídeo Pixel art"><img src="assets/frames/destaque-pixel-art-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Pixel art</span></button>
-<button class="quadro" type="button" data-estilo="destaque-debate-8bits" data-o="v" data-b="2" aria-label="Ver o vídeo Debate em 8 bits"><img src="assets/frames/destaque-debate-8bits-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate em 8 bits</span></button>
-<button class="quadro" type="button" data-estilo="destaque-tipografia-cinetica" data-o="v" data-b="5" aria-label="Ver o vídeo Tipografia cinética"><img src="assets/frames/destaque-tipografia-cinetica-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Tipografia cinética</span></button>
-<button class="quadro" type="button" data-estilo="destaque-debate-editorial" data-o="v" data-b="1" aria-label="Ver o vídeo Debate editorial"><img src="assets/frames/destaque-debate-editorial-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate editorial</span></button>
-<button class="quadro" type="button" data-estilo="destaque-ugc-cru" data-o="v" data-b="4" aria-label="Ver o vídeo UGC cru"><img src="assets/frames/destaque-ugc-cru-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">UGC cru</span></button>
-</div>
-<div class="coluna c5">
-<button class="quadro quadro-vivo" type="button" data-estilo="destaque-debate-editorial" data-o="v" data-b="1" aria-label="Ver o vídeo Debate editorial"><video src="assets/portfolio/destaque-debate-editorial.mp4" poster="assets/frames/destaque-debate-editorial-1.jpg" width="420" height="746" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="faixa">Debate editorial</span></button>
-<button class="quadro" type="button" data-estilo="destaque-ugc-cru" data-o="v" data-b="4" aria-label="Ver o vídeo UGC cru"><img src="assets/frames/destaque-ugc-cru-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">UGC cru</span></button>
-<button class="quadro" type="button" data-estilo="destaque-checagem-farmacia" data-o="v" data-b="0" aria-label="Ver o vídeo Checagem"><img src="assets/frames/destaque-checagem-farmacia-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Checagem</span></button>
-<button class="quadro quadro-vivo" type="button" data-estilo="destaque-editorial-carimbo" data-o="h" data-b="1" aria-label="Ver o vídeo Editorial com carimbos"><video src="assets/portfolio/destaque-editorial-carimbo.mp4" poster="assets/frames/destaque-editorial-carimbo-1.jpg" width="640" height="360" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="faixa">Editorial com carimbos</span></button>
-<button class="quadro" type="button" data-estilo="destaque-pixel-art" data-o="v" data-b="6" aria-label="Ver o vídeo Pixel art"><img src="assets/frames/destaque-pixel-art-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Pixel art</span></button>
-</div>
-<div class="coluna c6">
-<button class="quadro" type="button" data-estilo="destaque-dashboard-terminal" data-o="v" data-b="3" aria-label="Ver o vídeo Dashboard e terminal"><img src="assets/frames/destaque-dashboard-terminal-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Dashboard e terminal</span></button>
-<button class="quadro quadro-vivo" type="button" data-estilo="destaque-multiplano-noir" data-o="h" data-b="0" aria-label="Ver o vídeo Multiplano noir"><video src="assets/portfolio/destaque-multiplano-noir.mp4" poster="assets/frames/destaque-multiplano-noir-1.jpg" width="640" height="360" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="faixa">Multiplano noir</span></button>
-<button class="quadro" type="button" data-estilo="destaque-debate-8bits" data-o="v" data-b="2" aria-label="Ver o vídeo Debate em 8 bits"><img src="assets/frames/destaque-debate-8bits-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate em 8 bits</span></button>
-<button class="quadro quadro-vivo" type="button" data-estilo="destaque-tipografia-cinetica" data-o="v" data-b="5" aria-label="Ver o vídeo Tipografia cinética"><video src="assets/portfolio/destaque-tipografia-cinetica.mp4" poster="assets/frames/destaque-tipografia-cinetica-1.jpg" width="420" height="746" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video><span class="faixa">Tipografia cinética</span></button>
-<button class="quadro" type="button" data-estilo="destaque-debate-editorial" data-o="v" data-b="1" aria-label="Ver o vídeo Debate editorial"><img src="assets/frames/destaque-debate-editorial-1.jpg" width="420" height="746" alt="" decoding="async"><span class="faixa">Debate editorial</span></button>
-</div>
-</div>
-<div class="veu" aria-hidden="true"></div>
-<div class="hero-txt">
-  <p class="hero-linha">JGA Serviços de I.A. Atendimento em todo o Brasil</p>
-  <h1><span class="l">Vídeo, site e</span> <span class="l">atendimento</span> <em>feitos com IA.</em></h1>
-  <p class="hero-apoio">Toque num quadro, veja o vídeo em movimento e peça o seu estilo.</p>
-  <div class="hero-acoes"><a class="botao botao-g" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta no WhatsApp</a><a class="hero-link" href="#mais">Ver mais estilos</a></div>
-  <ul class="garantias"><li>Proposta sem compromisso</li><li>Você escolhe o estilo</li><li>Tudo combinado por escrito antes de começar</li></ul>
-</div>
-</section>
+<main id="inicio">
 
-<div class="rolante" role="region" aria-label="Serviços que fazemos">
-  <div class="trilho"><span><span>Geração de imagem</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Vídeo e motion</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Áudio e locução</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Sites e landing pages</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Conteúdo e SEO</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Gestão de anúncios</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Agentes de IA</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Sistemas sob medida</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i></span><span class="dup" aria-hidden="true"><span>Geração de imagem</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Vídeo e motion</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Áudio e locução</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Sites e landing pages</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Conteúdo e SEO</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Gestão de anúncios</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Agentes de IA</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i><span>Sistemas sob medida</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" focusable="false"><path d="M12 0c.8 6.7 5.3 11.2 12 12-6.7.8-11.2 5.3-12 12-.8-6.7-5.3-11.2-12-12 6.7-.8 11.2-5.3 12-12z"/></svg></i></span></div>
-</div>
-
-<section class="manifesto">
-  <p>Sua empresa precisa <b>aparecer</b>, <b>explicar o que faz</b> e <b>atender rápido</b>. A gente cuida do <b>vídeo</b>, do <b>site</b> e da <b>conversa com o cliente</b>, e você <b>acompanha e aprova</b>.</p>
-</section>
-
-<section id="servicos" class="sec">
-  <h2>Serviços</h2>
-  <div class="servicos-grade">
-    <div class="grupo"><h3>Imagem, vídeo e áudio</h3><ul><li><a href="servicos/geracao-de-imagem.html" data-desc="Presença visual constante sem contratar equipe de design, da campanha ao post do dia a dia.">Geração de imagem</a></li><li><a href="servicos/video-e-motion.html" data-desc="Vídeo publicitário e conteúdo em série, no ritmo que redes sociais e campanhas exigem.">Vídeo e motion</a></li><li><a href="servicos/audio-e-locucao.html" data-desc="Locução, dublagem e trilha prontas pra usar, sem estúdio e sem agenda de ator.">Áudio e locução</a></li></ul><p class="resumo">Peças prontas pra publicar, sem equipe de produção e sem estúdio.</p></div>
-<div class="grupo"><h3>Site, conteúdo e anúncios</h3><ul><li><a href="servicos/sites-e-landing-pages.html" data-desc="Página que representa a empresa de verdade e conduz direto pro contato ou pra venda.">Sites e landing pages</a></li><li><a href="servicos/conteudo-e-seo.html" data-desc="Marca ativa e encontrável, no Google e nas redes, de forma constante.">Conteúdo e SEO</a></li><li><a href="servicos/gestao-de-anuncios.html" data-desc="Campanha estruturada e acompanhada, sem queimar orçamento no achismo.">Gestão de anúncios</a></li></ul><p class="resumo">Aparecer no Google, mostrar o que você faz e levar o cliente até o contato.</p></div>
-<div class="grupo" id="agentes"><h3>Agentes e sistemas</h3><ul><li><a href="servicos/agente-whatsapp.html" data-desc="Responde, qualifica e agenda pelo WhatsApp 24 horas, sem perder lead por demora.">Agente pra WhatsApp</a></li><li><a href="servicos/agente-conteudo.html" data-desc="Gera pauta, texto e arte pros seus canais sozinho, seguindo a identidade da marca.">Agente de conteúdo</a></li><li><a href="servicos/agente-audio.html" data-desc="Produz locução, podcast e conteúdo em áudio sob demanda, sem depender de estúdio.">Agente de áudio</a></li><li><a href="servicos/sistemas-sob-medida.html" data-desc="Automação e software próprios, pensados pro processo específico da sua empresa, não um pacote genérico.">Sistemas e software sob medida</a></li></ul><p class="resumo">Atendimento e rotina rodando sozinhos, ajustados ao processo da sua empresa.</p></div>
-
-    <p class="servicos-desc" id="servicos-desc" aria-live="polite"></p>
+<!-- ===== ABERTURA (v5): mural curvo de janelas vivas, cada uma um servico num nicho ===== -->
+<section class="abre" id="abre" aria-labelledby="t-abre">
+  <div class="abre-palco">
+    <div class="mural" aria-hidden="true">
+      <div class="col" style="--k:-1.5">
+        <figure class="jan" data-v="site-clinica"><figcaption><b>Site</b>Clínica</figcaption></figure>
+        <figure class="jan" data-v="zap-restaurante"><figcaption><b>WhatsApp</b>Restaurante</figcaption></figure>
+        <figure class="jan" data-v="reel-academia"><figcaption><b>Vídeo</b>Academia</figcaption></figure>
+        <figure class="jan" data-v="auto-seguranca"><figcaption><b>Automação</b>Segurança do trabalho</figcaption></figure>
+      </div>
+      <div class="col" style="--k:-.5">
+        <figure class="jan" data-v="auto-loja"><figcaption><b>Automação</b>Loja</figcaption></figure>
+        <figure class="jan" data-v="site-pet"><figcaption><b>Site</b>Pet shop</figcaption></figure>
+        <figure class="jan" data-v="zap-imobiliaria"><figcaption><b>WhatsApp</b>Imobiliária</figcaption></figure>
+        <figure class="jan" data-v="site-salao"><figcaption><b>Site</b>Salão</figcaption></figure>
+      </div>
+      <div class="col" style="--k:.5">
+        <figure class="jan" data-v="zap-pet"><figcaption><b>WhatsApp</b>Pet shop</figcaption></figure>
+        <figure class="jan" data-v="site-imobiliaria"><figcaption><b>Site</b>Imobiliária</figcaption></figure>
+        <figure class="jan" data-v="auto-clinica"><figcaption><b>Automação</b>Clínica</figcaption></figure>
+        <figure class="jan" data-v="reel-farmacia"><figcaption><b>Vídeo</b>Farmácia</figcaption></figure>
+      </div>
+      <div class="col" style="--k:1.5">
+        <figure class="jan" data-v="site-academia"><figcaption><b>Site</b>Academia</figcaption></figure>
+        <figure class="jan" data-v="reel-salao"><figcaption><b>Vídeo</b>Salão</figcaption></figure>
+        <figure class="jan" data-v="site-restaurante"><figcaption><b>Site</b>Restaurante</figcaption></figure>
+        <figure class="jan" data-v="zap-clinica"><figcaption><b>WhatsApp</b>Clínica</figcaption></figure>
+      </div>
+    </div>
+    <div class="abre-veu" aria-hidden="true"></div>
+    <div class="abre-txt wrap">
+      <h1 id="t-abre">Site, WhatsApp, vídeo e automação. <em>Prontos pra sua empresa.</em></h1>
+      <p class="sub">Clínica, academia, pet shop, salão, loja, restaurante. A JGA monta tudo e você aprova pelo WhatsApp.</p>
+      <div class="acoes" data-cta>
+        <a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta no WhatsApp</a>
+        <a class="btn btn-linha" href="#servicos">Ver funcionando</a>
+      </div>
+    </div>
+    <div class="zoom" aria-hidden="true"><video muted loop playsinline preload="none" data-d="site-imobiliaria-1280" data-m="site-imobiliaria-540"></video></div>
+    <div class="rolar" aria-hidden="true"><i></i>role</div>
   </div>
 </section>
 
-<section id="trabalhos" class="sec sec-trabalhos">
-  <h2>Trabalhos entregues</h2>
-  <p class="trab-intro">Além dos vídeos, a gente faz o site, a página de vendas e o atendimento. Alguns exemplos já no ar.</p>
-  <div class="trab-grade"><article class="trab"><a class="trab-foto" href="https://duosst.com.br/" target="_blank" rel="noopener" aria-label="Ver o site no ar: Site de empresa de segurança do trabalho"><img src="assets/trabalhos/duo-site.jpg" width="1200" height="800" alt="Tela do trabalho: Site de empresa de segurança do trabalho" loading="lazy" decoding="async"></a><p class="trab-tag">Site institucional</p><h3>Site de empresa de segurança do trabalho</h3><p class="trab-desc">Serviços, treinamentos de NR com compra online ou presencial, palestras e botão de WhatsApp em todas as páginas.</p><a class="trab-link" href="https://duosst.com.br/" target="_blank" rel="noopener">Ver o site no ar</a></article><article class="trab"><a class="trab-foto" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener" aria-label="Ver a página no ar: Página de campanha com venda direta"><img src="assets/trabalhos/duo-campanha.jpg" width="1200" height="800" alt="Tela do trabalho: Página de campanha com venda direta" loading="lazy" decoding="async"></a><p class="trab-tag">Landing page</p><h3>Página de campanha com venda direta</h3><p class="trab-desc">Uma página só para vender uma palestra em vídeo: a oferta, o preço, a garantia de 7 dias e o botão de compra.</p><a class="trab-link" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener">Ver a página no ar</a></article><article class="trab"><div class="trab-foto"><img src="assets/trabalhos/aliment-loja.jpg" width="1200" height="800" alt="Tela do trabalho: Site e catálogo para loja de produtos naturais" loading="lazy" decoding="async"></div><p class="trab-tag">Site e catálogo</p><h3>Site e catálogo para loja de produtos naturais</h3><p class="trab-desc">Produtos por categoria, blog e atendimento direto pelo WhatsApp, com identidade em tons de verde e bege.</p></article></div>
-</section>
+<div class="fita" aria-hidden="true"><div class="fita-trilho">
+  <span>Clínica</span><span>Academia</span><span>Pet shop</span><span>Salão</span><span>Imobiliária</span><span>Loja</span><span>Restaurante</span><span>Segurança do trabalho</span><span>Oficina</span><span>Barbearia</span><span>Escola</span><span>Contabilidade</span>
+  <span>Clínica</span><span>Academia</span><span>Pet shop</span><span>Salão</span><span>Imobiliária</span><span>Loja</span><span>Restaurante</span><span>Segurança do trabalho</span><span>Oficina</span><span>Barbearia</span><span>Escola</span><span>Contabilidade</span>
+</div></div>
 
-<section id="mais" class="sec sec-mais">
-  <div class="mais-caixa">
-    <h3>Quer ver mais estilos?</h3>
-    <p>Estes são os estilos que a gente domina, além dos vídeos acima. Toque em um para pedir um vídeo assim, ou chame no WhatsApp e a gente mostra os que mais combinam com o seu assunto.</p>
-    <a class="botao botao-g" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20os%20v%C3%ADdeos%20do%20site%20da%20JGA%20e%20quero%20conhecer%20mais%20estilos%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Descobrir mais estilos</a>
+<!-- ===== VIRADA (v6): antes e depois com a chave que liga sozinha ===== -->
+<section class="v6-sec virada" aria-labelledby="t-vir">
+  <div class="wrap">
+    <div class="v6-cab"><span class="olho">O dia de quem tem empresa</span><h2 id="t-vir">Mesma empresa. <em>Outro dia.</em></h2><p class="lead">De um lado, o dono faz tudo sozinho. Do outro, a JGA ligou o site, o WhatsApp com IA, os vídeos e as automações.</p></div>
+    <div class="vir">
+      <figure class="vir-card antes">
+        <div class="vir-foto"><div class="vir-fotos"><img src="a/img/v6/q-clinica.jpg" alt=""><img src="a/img/v6/q-pet.jpg" alt=""><img src="a/img/v6/q-academia.jpg" alt=""><img src="a/img/v6/q-rest.jpg" alt=""></div>
+          <figcaption class="vir-chips"><span class="chip">38 mensagens sem resposta</span><span class="chip">Último post há 23 dias</span><span class="chip">Orçamento esquecido</span><span class="chip">Site de 2017</span></figcaption></div>
+        <div class="vir-txt"><h3 class="v6-h3">Tudo na sua mão</h3><p>Você atende o dia inteiro e responde mensagem de madrugada. Quem chama às 22h fecha com o concorrente.</p></div>
+      </figure>
+      <div class="vir-chave" data-virada><span class="chave" aria-hidden="true"><i></i></span><b>Modo automático</b><small>A JGA liga uma vez. Roda todo dia.</small></div>
+      <figure class="vir-card depois">
+        <div class="vir-foto"><div class="vir-fotos"><img src="a/img/v6/q-clinica.jpg" alt=""><img src="a/img/v6/q-pet.jpg" alt=""><img src="a/img/v6/q-academia.jpg" alt=""><img src="a/img/v6/q-rest.jpg" alt=""></div>
+          <div class="vir-notifs">
+            <div class="nt"><span class="nt-ic wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></span><div><p><b>WhatsApp · Clínica</b><small>08:00</small></p><span>Consulta de quinta confirmada pela IA</span></div></div>
+            <div class="nt"><span class="nt-ic wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></span><div><p><b>WhatsApp · Pet shop</b><small>11:20</small></p><span>Banho e tosa marcado pra sábado, 9h</span></div></div>
+            <div class="nt"><span class="nt-ic ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#fff"/></svg></span><div><p><b>Instagram · Academia</b><small>13:00</small></p><span>Reel publicado. 3 pessoas pediram o preço</span></div></div>
+            <div class="nt"><span class="nt-ic web"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><div><p><b>Site · Restaurante</b><small>19:40</small></p><span>12 pedidos de reserva respondidos</span></div></div>
+          </div></div>
+        <div class="vir-txt"><h3 class="v6-h3">A empresa <em>trabalhando sozinha</em></h3><p>O cliente é atendido na hora, o post sai no dia certo e você só confere pelo celular.</p></div>
+      </figure>
+    </div>
   </div>
-  <div class="est-bloco"><h4>Estilos de animação <b>51 estilos</b></h4><div class="est-fila"><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Archive%20lighttable%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Archive lighttable"><img src="assets/estilos/lemo-archive-lighttable.jpg" alt="Exemplo do estilo Archive lighttable" loading="lazy" decoding="async"><span>Archive lighttable</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Art%20deco%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Art deco"><img src="assets/estilos/lemo-art-deco.jpg" alt="Exemplo do estilo Art deco" loading="lazy" decoding="async"><span>Art deco</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ascii%20crt%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ascii crt"><img src="assets/estilos/lemo-ascii-crt.jpg" alt="Exemplo do estilo Ascii crt" loading="lazy" decoding="async"><span>Ascii crt</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Backrooms%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Backrooms"><img src="assets/estilos/lemo-backrooms.jpg" alt="Exemplo do estilo Backrooms" loading="lazy" decoding="async"><span>Backrooms</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Blueprint%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Blueprint"><img src="assets/estilos/lemo-blueprint.jpg" alt="Exemplo do estilo Blueprint" loading="lazy" decoding="async"><span>Blueprint</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Brick%20toy%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Brick toy"><img src="assets/estilos/lemo-brick-toy.jpg" alt="Exemplo do estilo Brick toy" loading="lazy" decoding="async"><span>Brick toy</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Briefing%20board%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Briefing board"><img src="assets/estilos/lemo-briefing-board.jpg" alt="Exemplo do estilo Briefing board" loading="lazy" decoding="async"><span>Briefing board</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Cel%20anime%2080s%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Cel anime 80s"><img src="assets/estilos/lemo-cel-anime-80s.jpg" alt="Exemplo do estilo Cel anime 80s" loading="lazy" decoding="async"><span>Cel anime 80s</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Crayon%20book%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Crayon book"><img src="assets/estilos/lemo-crayon-book.jpg" alt="Exemplo do estilo Crayon book" loading="lazy" decoding="async"><span>Crayon book</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Dark%20keynote%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Dark keynote"><img src="assets/estilos/lemo-dark-keynote.jpg" alt="Exemplo do estilo Dark keynote" loading="lazy" decoding="async"><span>Dark keynote</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Data%20physical%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Data physical"><img src="assets/estilos/lemo-data-physical.jpg" alt="Exemplo do estilo Data physical" loading="lazy" decoding="async"><span>Data physical</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Dataviz%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Dataviz"><img src="assets/estilos/lemo-dataviz.jpg" alt="Exemplo do estilo Dataviz" loading="lazy" decoding="async"><span>Dataviz</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Engraving%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Engraving"><img src="assets/estilos/lemo-engraving.jpg" alt="Exemplo do estilo Engraving" loading="lazy" decoding="async"><span>Engraving</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Game%20show%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Game show"><img src="assets/estilos/lemo-game-show.jpg" alt="Exemplo do estilo Game show" loading="lazy" decoding="async"><span>Game show</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Glass%20product%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Glass product"><img src="assets/estilos/lemo-glass-product.jpg" alt="Exemplo do estilo Glass product" loading="lazy" decoding="async"><span>Glass product</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Halftone%20dossier%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Halftone dossier"><img src="assets/estilos/lemo-halftone-dossier.jpg" alt="Exemplo do estilo Halftone dossier" loading="lazy" decoding="async"><span>Halftone dossier</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Hd%202d%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Hd 2d"><img src="assets/estilos/lemo-hd-2d.jpg" alt="Exemplo do estilo Hd 2d" loading="lazy" decoding="async"><span>Hd 2d</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Hologram%20hud%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Hologram hud"><img src="assets/estilos/lemo-hologram-hud.jpg" alt="Exemplo do estilo Hologram hud" loading="lazy" decoding="async"><span>Hologram hud</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Impasto%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Impasto"><img src="assets/estilos/lemo-impasto.jpg" alt="Exemplo do estilo Impasto" loading="lazy" decoding="async"><span>Impasto</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ink%20wash%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ink wash"><img src="assets/estilos/lemo-ink-wash.jpg" alt="Exemplo do estilo Ink wash" loading="lazy" decoding="async"><span>Ink wash</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Iso%20infographic%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Iso infographic"><img src="assets/estilos/lemo-iso-infographic.jpg" alt="Exemplo do estilo Iso infographic" loading="lazy" decoding="async"><span>Iso infographic</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Lidar%20survey%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Lidar survey"><img src="assets/estilos/lemo-lidar-survey.jpg" alt="Exemplo do estilo Lidar survey" loading="lazy" decoding="async"><span>Lidar survey</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Living%20screencast%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Living screencast"><img src="assets/estilos/lemo-living-screencast.jpg" alt="Exemplo do estilo Living screencast" loading="lazy" decoding="async"><span>Living screencast</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Lowpoly%20island%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Lowpoly island"><img src="assets/estilos/lemo-lowpoly-island.jpg" alt="Exemplo do estilo Lowpoly island" loading="lazy" decoding="async"><span>Lowpoly island</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Microgame%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Microgame"><img src="assets/estilos/lemo-microgame.jpg" alt="Exemplo do estilo Microgame" loading="lazy" decoding="async"><span>Microgame</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Microscope%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Microscope"><img src="assets/estilos/lemo-microscope.jpg" alt="Exemplo do estilo Microscope" loading="lazy" decoding="async"><span>Microscope</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Midcentury%20toon%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Midcentury toon"><img src="assets/estilos/lemo-midcentury-toon.jpg" alt="Exemplo do estilo Midcentury toon" loading="lazy" decoding="async"><span>Midcentury toon</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20One%20line%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo One line"><img src="assets/estilos/lemo-one-line.jpg" alt="Exemplo do estilo One line" loading="lazy" decoding="async"><span>One line</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Paper%20lantern%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Paper lantern"><img src="assets/estilos/lemo-paper-lantern.jpg" alt="Exemplo do estilo Paper lantern" loading="lazy" decoding="async"><span>Paper lantern</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Paper%20popup%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Paper popup"><img src="assets/estilos/lemo-paper-popup.jpg" alt="Exemplo do estilo Paper popup" loading="lazy" decoding="async"><span>Paper popup</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Papercut%20red%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Papercut red"><img src="assets/estilos/lemo-papercut-red.jpg" alt="Exemplo do estilo Papercut red" loading="lazy" decoding="async"><span>Papercut red</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Pictogram%20motion%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Pictogram motion"><img src="assets/estilos/lemo-pictogram-motion.jpg" alt="Exemplo do estilo Pictogram motion" loading="lazy" decoding="async"><span>Pictogram motion</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Pixel%20rpg%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Pixel rpg"><img src="assets/estilos/lemo-pixel-rpg.jpg" alt="Exemplo do estilo Pixel rpg" loading="lazy" decoding="async"><span>Pixel rpg</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Risograph%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Risograph"><img src="assets/estilos/lemo-risograph.jpg" alt="Exemplo do estilo Risograph" loading="lazy" decoding="async"><span>Risograph</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Rubber%20hose%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Rubber hose"><img src="assets/estilos/lemo-rubber-hose.jpg" alt="Exemplo do estilo Rubber hose" loading="lazy" decoding="async"><span>Rubber hose</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Satellite%20briefing%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Satellite briefing"><img src="assets/estilos/lemo-satellite-briefing.jpg" alt="Exemplo do estilo Satellite briefing" loading="lazy" decoding="async"><span>Satellite briefing</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Scifi%20toon%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Scifi toon"><img src="assets/estilos/lemo-scifi-toon.jpg" alt="Exemplo do estilo Scifi toon" loading="lazy" decoding="async"><span>Scifi toon</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Shadow%20puppet%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Shadow puppet"><img src="assets/estilos/lemo-shadow-puppet.jpg" alt="Exemplo do estilo Shadow puppet" loading="lazy" decoding="async"><span>Shadow puppet</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Silent%20film%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Silent film"><img src="assets/estilos/lemo-silent-film.jpg" alt="Exemplo do estilo Silent film" loading="lazy" decoding="async"><span>Silent film</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Silkscreen%20poster%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Silkscreen poster"><img src="assets/estilos/lemo-silkscreen-poster.jpg" alt="Exemplo do estilo Silkscreen poster" loading="lazy" decoding="async"><span>Silkscreen poster</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Spy%20titles%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Spy titles"><img src="assets/estilos/lemo-spy-titles.jpg" alt="Exemplo do estilo Spy titles" loading="lazy" decoding="async"><span>Spy titles</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Stained%20glass%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Stained glass"><img src="assets/estilos/lemo-stained-glass.jpg" alt="Exemplo do estilo Stained glass" loading="lazy" decoding="async"><span>Stained glass</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Swiss%20motion%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Swiss motion"><img src="assets/estilos/lemo-swiss-motion.jpg" alt="Exemplo do estilo Swiss motion" loading="lazy" decoding="async"><span>Swiss motion</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Teardown%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Teardown"><img src="assets/estilos/lemo-teardown.jpg" alt="Exemplo do estilo Teardown" loading="lazy" decoding="async"><span>Teardown</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Tilt%20shift%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Tilt shift"><img src="assets/estilos/lemo-tilt-shift.jpg" alt="Exemplo do estilo Tilt shift" loading="lazy" decoding="async"><span>Tilt shift</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ukiyoe%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ukiyoe"><img src="assets/estilos/lemo-ukiyoe.jpg" alt="Exemplo do estilo Ukiyoe" loading="lazy" decoding="async"><span>Ukiyoe</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Urban%20sketch%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Urban sketch"><img src="assets/estilos/lemo-urban-sketch.jpg" alt="Exemplo do estilo Urban sketch" loading="lazy" decoding="async"><span>Urban sketch</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Watercolor%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Watercolor"><img src="assets/estilos/lemo-watercolor.jpg" alt="Exemplo do estilo Watercolor" loading="lazy" decoding="async"><span>Watercolor</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20White%20model%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo White model"><img src="assets/estilos/lemo-white-model.jpg" alt="Exemplo do estilo White model" loading="lazy" decoding="async"><span>White model</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Whiteboard%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Whiteboard"><img src="assets/estilos/lemo-whiteboard.jpg" alt="Exemplo do estilo Whiteboard" loading="lazy" decoding="async"><span>Whiteboard</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Woodcut%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Woodcut"><img src="assets/estilos/lemo-woodcut.jpg" alt="Exemplo do estilo Woodcut" loading="lazy" decoding="async"><span>Woodcut</span></a></div></div><div class="est-bloco"><h4>Ilustração e arte <b>32 estilos</b></h4><div class="est-fila"><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Pencil%20%26%20watercolour%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Pencil &amp; watercolour"><img src="assets/estilos/ani-01.jpg" alt="Exemplo do estilo Pencil &amp; watercolour" loading="lazy" decoding="async"><span>Pencil &amp; watercolour</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Coloured%20pencil%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Coloured pencil"><img src="assets/estilos/ani-02.jpg" alt="Exemplo do estilo Coloured pencil" loading="lazy" decoding="async"><span>Coloured pencil</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Marker%20comic%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Marker comic"><img src="assets/estilos/ani-03.jpg" alt="Exemplo do estilo Marker comic" loading="lazy" decoding="async"><span>Marker comic</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Archival%20scrapbook%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Archival scrapbook"><img src="assets/estilos/ani-04.jpg" alt="Exemplo do estilo Archival scrapbook" loading="lazy" decoding="async"><span>Archival scrapbook</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Pixel%20art%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Pixel art"><img src="assets/estilos/ani-05.jpg" alt="Exemplo do estilo Pixel art" loading="lazy" decoding="async"><span>Pixel art</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Sumi-e%20ink%20painting%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Sumi-e ink painting"><img src="assets/estilos/ani-06.jpg" alt="Exemplo do estilo Sumi-e ink painting" loading="lazy" decoding="async"><span>Sumi-e ink painting</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ukiyo-e%20colour%20woodblock%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ukiyo-e colour woodblock"><img src="assets/estilos/ani-07.jpg" alt="Exemplo do estilo Ukiyo-e colour woodblock" loading="lazy" decoding="async"><span>Ukiyo-e colour woodblock</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Toy%20brick%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Toy brick"><img src="assets/estilos/ani-08.jpg" alt="Exemplo do estilo Toy brick" loading="lazy" decoding="async"><span>Toy brick</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ballpoint%20sketch%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ballpoint sketch"><img src="assets/estilos/ani-09.jpg" alt="Exemplo do estilo Ballpoint sketch" loading="lazy" decoding="async"><span>Ballpoint sketch</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Broken%20colour%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Broken colour"><img src="assets/estilos/ani-10.jpg" alt="Exemplo do estilo Broken colour" loading="lazy" decoding="async"><span>Broken colour</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Scratchboard%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Scratchboard"><img src="assets/estilos/ani-11.jpg" alt="Exemplo do estilo Scratchboard" loading="lazy" decoding="async"><span>Scratchboard</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Isometric%20cutaway%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Isometric cutaway"><img src="assets/estilos/ani-12.jpg" alt="Exemplo do estilo Isometric cutaway" loading="lazy" decoding="async"><span>Isometric cutaway</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Crayon%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Crayon"><img src="assets/estilos/ani-13.jpg" alt="Exemplo do estilo Crayon" loading="lazy" decoding="async"><span>Crayon</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Oil%20on%20canvas%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Oil on canvas"><img src="assets/estilos/ani-14.jpg" alt="Exemplo do estilo Oil on canvas" loading="lazy" decoding="async"><span>Oil on canvas</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Hand%20embroidery%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Hand embroidery"><img src="assets/estilos/ani-15.jpg" alt="Exemplo do estilo Hand embroidery" loading="lazy" decoding="async"><span>Hand embroidery</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Newsprint%20halftone%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Newsprint halftone"><img src="assets/estilos/ani-16.jpg" alt="Exemplo do estilo Newsprint halftone" loading="lazy" decoding="async"><span>Newsprint halftone</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Ink%20%26%20line-wash%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Ink &amp; line-wash"><img src="assets/estilos/ani-17.jpg" alt="Exemplo do estilo Ink &amp; line-wash" loading="lazy" decoding="async"><span>Ink &amp; line-wash</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Mid-century%20gouache%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Mid-century gouache"><img src="assets/estilos/ani-18.jpg" alt="Exemplo do estilo Mid-century gouache" loading="lazy" decoding="async"><span>Mid-century gouache</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Pen-and-ink%20stipple%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Pen-and-ink stipple"><img src="assets/estilos/ani-19.jpg" alt="Exemplo do estilo Pen-and-ink stipple" loading="lazy" decoding="async"><span>Pen-and-ink stipple</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Low-poly%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Low-poly"><img src="assets/estilos/ani-20.jpg" alt="Exemplo do estilo Low-poly" loading="lazy" decoding="async"><span>Low-poly</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Chalkboard%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Chalkboard"><img src="assets/estilos/ani-21.jpg" alt="Exemplo do estilo Chalkboard" loading="lazy" decoding="async"><span>Chalkboard</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Charcoal%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Charcoal"><img src="assets/estilos/ani-22.jpg" alt="Exemplo do estilo Charcoal" loading="lazy" decoding="async"><span>Charcoal</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Rubber%20hose%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Rubber hose"><img src="assets/estilos/ani-23.jpg" alt="Exemplo do estilo Rubber hose" loading="lazy" decoding="async"><span>Rubber hose</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Flat%20vector%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Flat vector"><img src="assets/estilos/ani-24.jpg" alt="Exemplo do estilo Flat vector" loading="lazy" decoding="async"><span>Flat vector</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Cut-paper%20collage%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Cut-paper collage"><img src="assets/estilos/ani-25.jpg" alt="Exemplo do estilo Cut-paper collage" loading="lazy" decoding="async"><span>Cut-paper collage</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Toy-theatre%20paper%20collage%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Toy-theatre paper collage"><img src="assets/estilos/ani-26.jpg" alt="Exemplo do estilo Toy-theatre paper collage" loading="lazy" decoding="async"><span>Toy-theatre paper collage</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Risograph%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Risograph"><img src="assets/estilos/ani-27.jpg" alt="Exemplo do estilo Risograph" loading="lazy" decoding="async"><span>Risograph</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Cyanotype%20blueprint%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Cyanotype blueprint"><img src="assets/estilos/ani-28.jpg" alt="Exemplo do estilo Cyanotype blueprint" loading="lazy" decoding="async"><span>Cyanotype blueprint</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Single-line%20engraving%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Single-line engraving"><img src="assets/estilos/ani-29.jpg" alt="Exemplo do estilo Single-line engraving" loading="lazy" decoding="async"><span>Single-line engraving</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Storybook%20pencil%20%2B%20watercolour%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Storybook pencil + watercolour"><img src="assets/estilos/ani-30.jpg" alt="Exemplo do estilo Storybook pencil + watercolour" loading="lazy" decoding="async"><span>Storybook pencil + watercolour</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Folk-tale%20storybook%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Folk-tale storybook"><img src="assets/estilos/ani-31.jpg" alt="Exemplo do estilo Folk-tale storybook" loading="lazy" decoding="async"><span>Folk-tale storybook</span></a><a class="est-card" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20o%20estilo%20Dream%20glaze%20no%20site%20da%20JGA%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Pedir vídeo no estilo Dream glaze"><img src="assets/estilos/ani-32.jpg" alt="Exemplo do estilo Dream glaze" loading="lazy" decoding="async"><span>Dream glaze</span></a></div></div>
 </section>
 
-<section id="processo" class="sec sec-processo sec-claro">
-  <div class="processo-topo">
-    <h2>Como funciona</h2>
-    <div class="processo-botoes"><button type="button" id="p-volta" aria-label="Voltar">&#8592;</button><button type="button" id="p-avanca" aria-label="Avançar">&#8594;</button></div>
+<!-- ===== SERVICOS (v5): lista que passa + palco fixo com o video do servico da vez ===== -->
+<section class="pal" id="servicos" aria-labelledby="t-serv">
+  <div class="wrap pal-cab">
+    <h2 id="t-serv">Quatro serviços. <em>Funcionando em qualquer nicho.</em></h2>
+    <p class="lead">Role e veja cada um rodando numa empresa diferente.</p>
   </div>
-  <div class="barra" aria-hidden="true"><i id="p-barra"></i></div>
-  <ol class="momentos" id="momentos"><li class="momento"><b>Você chama no WhatsApp</b><p>Conta em poucas palavras o que a sua empresa precisa.</p></li><li class="momento"><b>Entendemos o seu negócio</b><p>Fazemos as perguntas que faltam sobre o público, o prazo e onde o material vai ser usado.</p></li><li class="momento"><b>Você recebe a proposta</b><p>Escopo, prazo e investimento por escrito, antes de qualquer pagamento.</p></li><li class="momento"><b>Você escolhe o estilo</b><p>Os estilos desta página servem de ponto de partida. É só apontar o que mais combina.</p></li><li class="momento"><b>Produzimos com IA e revisão humana</b><p>Cada entrega passa por curadoria humana antes de chegar até você.</p></li><li class="momento"><b>Entrega e ajuste</b><p>Você recebe pronto pra publicar ou já rodando, com espaço pra ajuste até bater com o que precisa.</p></li></ol>
+  <div class="wrap pal-grade">
+    <ol class="pal-lista">
+      <li class="p-item" data-a="0">
+        <span class="p-num">01 · Sites e páginas de venda</span>
+        <h3>Quem procura no Google acha você.</h3>
+        <p>Site rápido, com a cara da sua marca e botão direto pro WhatsApp. Abre bem no celular.</p>
+        <div class="p-chips"><button data-i="0">Restaurante</button><button data-i="1">Clínica</button></div>
+        <ul class="p-links"><li><a href="https://jga-servicos-ia.netlify.app/servicos/sites-e-landing-pages.html">Sites e landing pages</a></li><li><a href="https://jga-servicos-ia.netlify.app/servicos/conteudo-e-seo.html">Conteúdo e SEO</a></li><li><a href="https://jga-servicos-ia.netlify.app/servicos/gestao-de-anuncios.html">Gestão de anúncios</a></li></ul>
+      </li>
+      <li class="p-item" data-a="2">
+        <span class="p-num">02 · Atendimento no WhatsApp com IA</span>
+        <h3>Responde às 22h47, com preço e foto.</h3>
+        <p>O cliente pergunta a qualquer hora e já sai com horário marcado ou pedido feito.</p>
+        <div class="p-chips"><button data-i="2">Pet shop</button><button data-i="3">Restaurante</button></div>
+        <ul class="p-links"><li><a href="https://jga-servicos-ia.netlify.app/servicos/agente-whatsapp.html">Agente pra WhatsApp</a></li></ul>
+      </li>
+      <li class="p-item" data-a="4">
+        <span class="p-num">03 · Vídeos e conteúdo</span>
+        <h3>Vídeo pronto pra postar, com a cara da sua marca.</h3>
+        <p>Roteiro, imagem, legenda e chamada no fim. Sem estúdio e sem equipe.</p>
+        <div class="p-chips"><button data-i="4">Academia</button><button data-i="5">Salão</button></div>
+        <ul class="p-links"><li><a href="https://jga-servicos-ia.netlify.app/servicos/video-e-motion.html">Vídeo e motion</a></li><li><a href="https://jga-servicos-ia.netlify.app/servicos/geracao-de-imagem.html">Geração de imagem</a></li><li><a href="https://jga-servicos-ia.netlify.app/servicos/audio-e-locucao.html">Áudio e locução</a></li></ul>
+      </li>
+      <li class="p-item" data-a="6">
+        <span class="p-num">04 · Automações</span>
+        <h3>A rotina anda sozinha. Você só acompanha.</h3>
+        <p>Pedido, agenda e aviso de vencimento entram no painel e o cliente é avisado no WhatsApp.</p>
+        <div class="p-chips"><button data-i="6">Loja</button><button data-i="7">Segurança do trabalho</button></div>
+        <ul class="p-links"><li><a href="https://jga-servicos-ia.netlify.app/servicos/agente-conteudo.html">Agente de conteúdo</a></li><li><a href="https://jga-servicos-ia.netlify.app/servicos/sistemas-sob-medida.html">Sistemas sob medida</a></li></ul>
+      </li>
+    </ol>
+    <div class="pal-palco" aria-hidden="true">
+      <div class="p-brilho"></div>
+      <div class="p-tela">
+        <div class="p-barra"><i></i><i></i><i></i><span class="p-dom">brasaeprato.com.br</span><span class="p-tag">Site</span></div>
+        <div class="p-videos"></div>
+        <div class="p-lamina"></div>
+      </div>
+      <div class="p-fita"><i class="agulha"></i></div>
+    </div>
+  </div>
 </section>
 
-<section id="faq" class="sec sec-faq">
-  <h2>Dúvidas</h2>
-  <div class="faq-texto"><p><b>Quanto custa?</b> Cada proposta é montada sob medida depois de entender o que você precisa, por isso não existe pacote fechado com preço fixo. Na conversa inicial você já sai com escopo, prazo e investimento definidos, sem letra miúda.</p><p><b>Quanto tempo demora?</b> Depende do serviço: uma peça pontual (carrossel, imagem) sai em poucos dias; um site institucional simples fica pronto em 1 a 2 semanas; sistemas mais robustos, como CRM, ERP e agente de IA, variam conforme a complexidade. O prazo exato já vem definido na proposta.</p><p><b>Quem fica dono do site, domínio e sistema?</b> Você. Site, domínio e hospedagem ficam registrados no seu nome. A gente configura tudo e te entrega o acesso completo. Criamos um usuário separado só pra manutenção, mas o seu tem controle total e pode trocar a senha quando quiser.</p><p><b>Como funciona o pagamento?</b> Normalmente 50% no início e 50% na entrega, pra projetos pontuais. Serviços recorrentes, como agente de IA, anúncios e conteúdo, são cobrados mensalmente. Tudo combinado por escrito antes de começar.</p><p><b>Já tenho site ou Instagram, ainda faz sentido contratar?</b> Faz. Muita empresa já tem alguma presença mas sem estrutura: site que não converte, Instagram parado, atendimento manual. A gente entra exatamente nesse ponto: ajusta o que já existe ou substitui só o que não funciona, sem jogar fora o que já é seu.</p><p><b>Preciso entender de tecnologia pra trabalhar com vocês?</b> Não. Você explica o que precisa e a gente cuida da parte técnica, entregando pronto pra usar. E se quiser aprender a mexer você mesmo depois, oferecemos mentoria pra isso.</p><p><b>Vocês atendem fora de Sete Lagoas?</b> Sim. Atendemos empresas de todo o Brasil, e a conversa toda acontece pelo WhatsApp.</p></div>
+<!-- ===== CAPAS (v5): duas fileiras correndo em sentidos opostos com a rolagem ===== -->
+<section class="capas" aria-label="Exemplos de páginas, conversas e painéis">
+  <div class="capas-fila ida"></div>
+  <div class="capas-fila volta"></div>
 </section>
 
-<section id="contato" class="sec sec-cta">
-  <div class="cta-txt">
-    <p>Conte o que a sua empresa precisa e receba uma proposta sem compromisso.</p>
-    <div class="cta-linha"><a class="botao botao-p" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Falar no WhatsApp</a><a class="cta-link" href="mailto:joaogabriel.alves.1@hotmail.com">ou escrever por e-mail</a></div>
+<!-- ===== SIMULACAO (v6): a conversa, o site em camadas e o post, um depois do outro ===== -->
+<section class="v6-sec sim" data-sim aria-labelledby="t-sim">
+  <div class="wrap">
+    <div class="v6-cab"><span class="olho">Um dia rodando</span><h2 id="t-sim">Veja a JGA <em>trabalhando por você</em></h2><p class="lead">Uma cliente chama de madrugada, o site novo entra no ar e o post traz gente nova. Três empresas, três serviços, nenhuma pausa no seu dia.</p></div>
+    <div class="sim-palco">
+      <div class="sim-janela">
+        <div class="sj-topo"><i></i><span>Clínica Lumi<small>atendente com IA · online</small></span></div>
+        <div class="sj-chat">
+          <div class="sm cli" data-passo>Oi! Vocês atendem sábado? Queria marcar uma limpeza de pele<small>23:14</small></div>
+          <div class="sm ia" data-passo>Oi, Ana! Atendemos sim. Olha como está a agenda de sábado:<small>23:14</small></div>
+          <div class="sj-agenda" data-passo>
+            <div class="ocup"><b>09:00</b><span>Dra. Paula</span><em>ocupado</em></div>
+            <div><b>10:30</b><span>Dra. Paula</span><em class="livre">livre</em></div>
+            <div><b>14:00</b><span>Dra. Bia</span><em class="livre">livre</em></div>
+          </div>
+          <div class="sm cli" data-passo>10:30 tá ótimo<small>23:15</small></div>
+          <div class="sm ia" data-passo>Marcado! Sábado, 10:30, com a Dra. Paula. Na sexta te mando um lembrete por aqui.<small>23:15</small></div>
+          <div class="sm-acoes" data-passo><span class="aprovar" data-aprovar>Salvo na agenda</span><span>Lembrete na sexta</span></div>
+        </div>
+      </div>
+      <figure class="sim-arte" data-arte aria-hidden="true">
+        <div class="camada c0"><b>fundo</b></div>
+        <div class="camada c1"><b>foto</b></div>
+        <div class="camada c2"><b>texto</b><span>Treino com quem entende de você</span></div>
+        <div class="camada c3"><b>botões</b><i></i><i></i></div>
+        <div class="arte-final"><img src="a/p/site-academia-640.jpg" alt="" loading="lazy"></div>
+        <figcaption>site da Forja Academia, montado</figcaption>
+      </figure>
+      <div class="sim-fone" data-fone>
+        <div class="sf-tela">
+          <div class="ig-topo"><span class="ig-av"></span><b>salaoambar</b><small>agora</small></div>
+          <div class="ig-post"><img src="a/img/v6/ig-salao.jpg" alt="Post de um salão de beleza" loading="lazy"></div>
+          <div class="ig-acoes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3L9.5 14.5M22 3l-7 19-3.5-7.5L4 11z"/></svg></div>
+          <p class="ig-curt"><b data-n="1284">1.284</b> curtidas</p>
+          <div class="ig-coments"><p data-coment><b>carol.m</b>tem horário sábado?</p><p data-coment><b>ju_reis</b>quanto fica a unha em gel?</p></div>
+        </div>
+        <div class="sf-dm"><div class="nt"><span class="nt-ic wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></span><div><p><b>WhatsApp · Salão Âmbar</b><small>agora</small></p><span>A IA respondeu as 2 perguntas e marcou 1 horário</span></div></div></div>
+      </div>
+    </div>
+    <ol class="sim-passos">
+      <li><span>23:14</span>A cliente chama e a IA marca o horário</li>
+      <li><span>09:00</span>O site novo entra no ar</li>
+      <li><span>12:00</span>O post sai e traz gente nova</li>
+      <li><span>o dia todo</span>Você só confere e aprova</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== FABRICA (v4): navegador com prisma + contadores, mapa da cidade, pedido gerando ===== -->
+<section class="fab" id="fabrica" aria-labelledby="t-fab">
+  <div class="fab-palco">
+    <div class="fab-cab wrap">
+      <div class="fab-tits" aria-live="off">
+        <h2 id="t-fab" class="fab-t on" data-f="0">Um pedido entra.<br><em>Sai uma página que vende.</em></h2>
+        <h2 class="fab-t" data-f="1" aria-hidden="true">Uma página pra cada<br><em>empresa da cidade.</em></h2>
+        <h2 class="fab-t" data-f="2" aria-hidden="true">Você pede no WhatsApp.<br><em>A gente entrega pronto.</em></h2>
+      </div>
+    </div>
+
+    <div class="fab-cena wrap">
+      <div class="nav-j">
+        <div class="nav-barra"><i></i><i></i><i></i><span class="nav-url"><b class="url-t">suaempresa.com.br</b><u class="cursor"></u></span><span class="nav-tag">Página de vendas</span></div>
+        <div class="nav-corpo">
+          <!-- cena 1: prisma -->
+          <div class="fc fc-1">
+            <canvas class="fab-cv" aria-hidden="true"></canvas>
+            <div class="pg-monta" aria-hidden="true">
+              <span class="pm-tag">Clínica em Sete Lagoas</span>
+              <p class="pm-h">Sua avaliação marcada<br>em menos de 1 minuto.</p>
+              <span class="pm-btn">Agendar pelo WhatsApp</span>
+              <div class="pm-cards"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <!-- cena 2: mapa -->
+          <div class="fc fc-2" aria-hidden="true">
+            <div class="mapa-cab"><span>Mapa · Sete Lagoas</span><span>Páginas prontas <b class="mp-n">0</b>/8</span></div>
+            <svg class="mapa-ruas" viewBox="0 0 1000 520" preserveAspectRatio="none">
+              <path d="M-20 140 L1020 90"/><path d="M-20 330 L1020 300"/><path d="M-20 470 L1020 440"/>
+              <path d="M180 -20 L230 540"/><path d="M470 -20 L440 540"/><path d="M760 -20 L800 540"/>
+              <path class="diag" d="M40 520 L960 20"/><path class="diag" d="M300 540 L1000 210"/>
+            </svg>
+            <div class="pinos"></div>
+          </div>
+          <!-- cena 3: pedido gerando -->
+          <div class="fc fc-3" aria-hidden="true">
+            <div class="ped">
+              <div class="ped-cx"><span class="ped-rot">Pedido</span><p class="ped-txt"><span class="ped-dig"></span><u class="cursor"></u></p>
+                <div class="ped-pe"><span class="chip">Sete Lagoas</span><span class="chip">Celular e computador</span><span class="ped-ger">Gerar</span></div></div>
+              <div class="ped-prev"><div class="pv-barra"><i></i><i></i><i></i><span>clinicavitta.com.br</span></div>
+                <div class="pv-c"><div class="pv-h"></div><div class="pv-h2"></div><div class="pv-b"></div><div class="pv-g"><i></i><i></i><i></i></div></div>
+                <span class="pv-ok">Página pronta</span></div>
+            </div>
+          </div>
+          <div class="risco" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="mets" aria-hidden="true">
+        <div class="met"><span class="met-r">Velocidade</span><div class="met-l"><svg class="gauge" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18"/><circle class="g-v" cx="22" cy="22" r="18"/></svg><b class="m-vel">0</b><small>de 100</small></div></div>
+        <div class="met"><span class="met-r">Abre em</span><div class="met-l"><b class="m-abre">0,0 s</b></div><div class="pontos"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="met"><span class="met-r">Seções</span><div class="met-l"><b class="m-sec">0/6</b></div><div class="secs"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="met met-conv"><span class="met-r"><s></s>Atendimento ao vivo</span><svg class="spark" viewBox="0 0 160 40" preserveAspectRatio="none"><path d="M0 34 L20 30 L40 32 L60 24 L80 26 L100 16 L120 18 L140 8 L160 6"/></svg><span class="m-btn">Quero agora</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="p7" id="parede7" data-p7 aria-labelledby="t-p7">
+  <div class="p7-mundo"><div class="p7-parede" aria-hidden="false"></div></div>
+  <div class="p7-veu"></div>
+  <div class="p7-intro"><b>Um roteiro.</b><span>Agora olha de longe.</span></div>
+  <div class="p7-cab"><h2 id="t-p7">Um roteiro, <em>dezenas de caras.</em></h2><p>Cada vídeo daqui saiu do mesmo jeito de trabalhar, num estilo diferente. Toque num cartão de pé pra assistir.</p></div>
+</section>
+
+<section class="bloco" id="estilos" aria-labelledby="t-est">
+  <div class="wrap estilos">
+    <div>
+      <span class="etiqueta">Você escolhe o estilo</span>
+      <h2 id="t-est">O mesmo vídeo, <em>do jeito da sua marca</em></h2>
+      <p class="lead" style="margin-top:18px">Toque num estilo e veja o mesmo roteiro mudar de cara. São 51 estilos de animação e 32 de ilustração pra começar a conversa.</p>
+      <div class="tabs" role="group" aria-label="Estilos de vídeo">
+        <button class="tab" aria-pressed="true" data-v="reel-01-risograph">Risograph</button>
+        <button class="tab" aria-pressed="false" data-v="reel-02-colagem">Colagem</button>
+        <button class="tab" aria-pressed="false" data-v="reel-03-lowpoly">Low-poly</button>
+        <button class="tab" aria-pressed="false" data-v="reel-04-tipografia">Tipografia</button>
+        <button class="tab" aria-pressed="false" data-v="reel-05-checagem">Checagem</button>
+        <button class="tab" aria-pressed="false" data-v="reel-06-camadas">Camadas</button>
+      </div>
+    </div>
+    <div class="cel-estilo"><video id="vEstilo" src="a/v/reel-01-risograph.mp4" poster="a/v/reel-01-risograph.jpg" muted loop playsinline autoplay></video></div>
+  </div>
+</section>
+
+<section class="bloco chao" id="trabalhos" aria-labelledby="t-trab">
+  <div class="wrap">
+    <div class="cab">
+      <span class="etiqueta">Trabalhos no ar</span>
+      <h2 id="t-trab">Não é promessa. <em>Já está no ar.</em></h2>
+      <p class="lead">Sites, páginas de venda e vídeos feitos pela JGA para empresas de verdade.</p>
+    </div>
+    <div class="trab">
+      <a class="site" href="https://duosst.com.br/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-site.jpg" alt="Site da DUO SST" loading="lazy"></div><div class="txt"><small>Site institucional</small><h3>Empresa de segurança do trabalho</h3><p>Serviços, treinamentos de NR com compra online ou presencial e WhatsApp em todas as páginas.</p><span class="ver">Ver o site no ar</span></div></a>
+      <a class="site" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-campanha.jpg" alt="Página da campanha Outubro Rosa da DUO SST" loading="lazy"></div><div class="txt"><small>Landing page</small><h3>Campanha com venda direta</h3><p>Uma página só pra vender uma palestra em vídeo: oferta, preço, garantia de 7 dias e compra.</p><span class="ver">Ver a página no ar</span></div></a>
+      <div class="site"><div class="shot"><img src="a/img/aliment-loja.jpg" alt="Site da Aliment, loja de produtos naturais" loading="lazy"></div><div class="txt"><small>Site e catálogo</small><h3>Loja de produtos naturais</h3><p>Produtos por categoria, blog e atendimento direto pelo WhatsApp, em tons de verde e bege.</p></div></div>
+    </div>
+
+    <div class="canais-cab">
+      <h3>Canais no YouTube criados do zero</h3>
+      <p>Roteiro, voz, animação, capa e publicação feitos pela JGA, com IA e revisão humana.</p>
+    </div>
+    <div class="canais">
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/pv07.jpg" alt="Capa de vídeo de um canal de psicologia" loading="lazy"></div>
+        <div class="txt"><span><b>Canal de psicologia</b><small>Relacionamento e mente, em português</small></span></div>
+        <p class="prova"><strong>62,7 mil</strong> visualizações num vídeo só, a maior parte vinda da página inicial do YouTube</p>
+      </div>
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/lnen.jpg" alt="Capa de vídeo de um canal nerd em inglês" loading="lazy"></div>
+        <div class="txt"><span><b>Canal nerd em inglês</b><small>Lutas e teorias de anime, games e heróis</small></span></div>
+        <p class="prova">Lutas em <strong>pixel art animadas em código</strong>, com câmera de cinema e narração</p>
+      </div>
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/lnbr.jpg" alt="Capa de vídeo de um canal nerd em português" loading="lazy"></div>
+        <div class="txt"><span><b>Canal nerd em português</b><small>A versão brasileira, com voz em português</small></span></div>
+        <p class="prova">O mesmo vídeo <strong>adaptado pra outro idioma</strong>: texto, voz e capa</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" aria-labelledby="t-quem">
+  <div class="wrap">
+    <div class="cab"><span class="etiqueta">Pra quem é</span><h2 id="t-quem">Feito pra quem <em>vive sem tempo</em></h2></div>
+    <div class="quem">
+      <div class="lista sim"><h3>É pra você se</h3><ul>
+        <li>Você atende cliente o dia todo e responde mensagem de noite</li>
+        <li>Sabe que precisa postar, mas o Instagram parou</li>
+        <li>Tem site antigo, ou não tem site nenhum</li>
+        <li>Quer resultado sem aprender ferramenta nova</li>
+      </ul></div>
+      <div class="lista nao"><h3>Não é pra você se</h3><ul>
+        <li>Quer que tudo vá pro ar sem você ver: aqui você sempre aprova</li>
+        <li>Procura pacote pronto com preço de prateleira: cada proposta é sob medida</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco chao" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="cab"><span class="etiqueta">Do primeiro oi até o ar</span><h2 id="t-como">Seis passos, <em>tudo por escrito</em></h2></div>
+    <ol class="cards6">
+      <li class="card6" data-revelar><span class="n">1</span><h3>Você chama no WhatsApp</h3><p>Conta em poucas palavras o que a empresa precisa.</p></li>
+      <li class="card6" data-revelar><span class="n">2</span><h3>Entendemos o negócio</h3><p>Perguntamos o que falta sobre público, prazo e onde o material vai rodar.</p></li>
+      <li class="card6" data-revelar><span class="n">3</span><h3>Você recebe a proposta</h3><p>Escopo, prazo e investimento por escrito, antes de qualquer pagamento.</p></li>
+      <li class="card6" data-revelar><span class="n">4</span><h3>Você escolhe o estilo</h3><p>Os estilos desta página são o ponto de partida.</p></li>
+      <li class="card6" data-revelar><span class="n">5</span><h3>Produzimos com IA e revisão humana</h3><p>Cada entrega passa por curadoria antes de chegar até você.</p></li>
+      <li class="card6" data-revelar><span class="n">6</span><h3>Entrega e ajuste</h3><p>Pronto pra publicar ou já rodando, com ajuste até ficar certo.</p></li>
+    </ol>
+    <div class="numeros">
+      <div><b data-conta6="51">51</b>estilos de animação</div>
+      <div><b data-conta6="32">32</b>estilos de ilustração</div>
+      <div><b data-conta6="10">10</b>serviços com página própria</div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" aria-labelledby="t-autor">
+  <div class="wrap autor">
+    <div class="foto"><span class="disco"></span><img src="a/img/joao.jpg" alt="João Gabriel, fundador da JGA" loading="lazy"></div>
+    <div>
+      <span class="etiqueta">Quem faz</span>
+      <h2 id="t-autor">João Gabriel</h2>
+      <p><em style="font-size:19px">Fundador da JGA Serviços de I.A</em></p>
+      <p>Trabalha com automação de processos numa siderúrgica e leva o mesmo método pras pequenas empresas: entender a rotina primeiro e só depois colocar a IA pra trabalhar. Atende de Sete Lagoas pra todo o Brasil, com a conversa toda pelo WhatsApp.</p>
+      <div class="compromissos">
+        <div><b>Proposta por escrito</b>Escopo, prazo e investimento antes de começar.</div>
+        <div><b>Você é o dono</b>Site, domínio e sistema ficam no seu nome.</div>
+        <div><b>50% e 50%</b>Metade no início e metade na entrega, em projeto pontual.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="fita fita-2" aria-hidden="true"><div class="fita-trilho">
+  <span>Site no seu nome</span><span>Proposta por escrito</span><span>Você aprova tudo</span><span>IA com revisão humana</span><span>Atendimento em todo o Brasil</span><span>50% só na entrega</span><span>Ajuste até ficar certo</span><span>Site no seu nome</span><span>Proposta por escrito</span><span>Você aprova tudo</span><span>IA com revisão humana</span><span>Atendimento em todo o Brasil</span><span>50% só na entrega</span><span>Ajuste até ficar certo</span>
+</div></div>
+
+<!-- ===== OFERTA (v6): cartao com borda girando, chama e brasas ===== -->
+<section class="v6-sec oferta-sec" id="proposta" aria-labelledby="t-of">
+  <div class="brasas" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="oferta" data-cta>
+      <span class="olho quente"><svg class="chama" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFB000" d="M12 2c1 3.5 5 5.6 5 10.5A5 5 0 0 1 12 18a5 5 0 0 1-5-5.2c0-2.3 1.3-3.6 2.2-4.6.2 1.6 1 2.6 2 3.1C11 8.6 11.2 5 12 2z"/><path fill="#FF5A00" d="M12 22a6 6 0 0 1-6-6c0-1.4.5-2.6 1.2-3.6A5 5 0 0 0 12 18a5 5 0 0 0 4.8-5.6c.7 1 1.2 2.2 1.2 3.6a6 6 0 0 1-6 6z"/></svg> Proposta grátis</span>
+      <h2 id="t-of">Tudo que a sua empresa precisa <em>pra vender sozinha</em></h2>
+      <ul class="inclui">
+        <li>Site no seu nome, com domínio e botão de WhatsApp</li>
+        <li>Atendimento com IA que responde a qualquer hora</li>
+        <li>Vídeos e posts no estilo da sua marca</li>
+        <li>Automações de lembrete, orçamento e relatório</li>
+        <li>Você aprova tudo antes de ir pro ar</li>
+      </ul>
+      <div class="valor"><small>Investimento</small><strong>Sob medida</strong><span>Escopo, prazo e preço por escrito, <b>antes de qualquer pagamento</b></span></div>
+      <a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir minha proposta no WhatsApp</a>
+      <p class="seguro">Sem compromisso. A conversa toda é pelo WhatsApp.</p>
+    </div>
+    <div class="garantia"><div class="selo"><b>50%</b><span>na entrega</span></div><div><h3>A segunda metade só quando você aprovar</h3><p>Metade no início e metade na entrega. E a gente ajusta até ficar do jeito que você pediu.</p></div></div>
+  </div>
+</section>
+
+<section class="bloco" id="perguntas" aria-labelledby="t-faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab"><span class="etiqueta">Dúvidas</span><h2 id="t-faq">Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details><summary>Quanto custa?</summary><p>Cada proposta é montada sob medida depois de entender o que você precisa, por isso não existe pacote fechado com preço fixo. Na conversa inicial você já sai com escopo, prazo e investimento definidos, sem letra miúda.</p></details>
+      <details><summary>Quanto tempo demora?</summary><p>Uma peça pontual, como carrossel ou imagem, sai em poucos dias. Um site institucional simples fica pronto em 1 a 2 semanas. Sistemas maiores, como agente de IA, variam conforme a complexidade. O prazo exato vem na proposta.</p></details>
+      <details><summary>Quem fica dono do site, domínio e sistema?</summary><p>Você. Site, domínio e hospedagem ficam no seu nome. A gente configura tudo e entrega o acesso completo, com um usuário separado só pra manutenção.</p></details>
+      <details><summary>Como funciona o pagamento?</summary><p>Em projeto pontual, 50% no início e 50% na entrega. Serviços recorrentes, como atendimento com IA, anúncios e conteúdo, são mensais. Tudo combinado por escrito antes de começar.</p></details>
+      <details><summary>Já tenho site ou Instagram. Ainda faz sentido?</summary><p>Faz. A gente ajusta o que já existe ou troca só o que não funciona, sem jogar fora o que já é seu.</p></details>
+      <details><summary>Preciso entender de tecnologia?</summary><p>Não. Você explica o que precisa e a gente entrega pronto pra usar. Se quiser aprender a mexer depois, tem mentoria pra isso.</p></details>
+      <details><summary>Vocês atendem fora de Sete Lagoas?</summary><p>Sim. Atendemos empresas de todo o Brasil, com a conversa toda pelo WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="fim chao" aria-labelledby="t-fim">
+  <div class="brilho" aria-hidden="true"></div>
+  <div class="brasas" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p class="fim-pre">Imagina amanhã,</p>
+    <p class="fim-grande" aria-hidden="true">8h da manhã.</p>
+    <h2 id="t-fim">O primeiro cliente do dia <em>já foi atendido.</em></h2>
+    <p class="lead">Você monta uma vez com a gente e a sua empresa trabalha todo dia.</p>
+    <div class="acoes" data-cta><a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta no WhatsApp</a></div>
   </div>
 </section>
 
 </main>
 
-<footer class="rodape">
-  <span>JGA Serviços de I.A</span>
-  <nav aria-label="Rodapé"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#mais">Estilos</a><a href="#processo">Como funciona</a><a href="blog/index.html">Blog</a><a href="#faq">Dúvidas</a></nav>
-  <span class="rodape-dir">2026</span>
-</footer>
+<footer><div class="wrap"><span>JGA Serviços de I.A · Sete Lagoas, MG · atendimento em todo o Brasil</span><span>WhatsApp (31) 99823-4864</span></div></footer>
 
-<dialog id="player" aria-label="Vídeo de amostra">
-  <button type="button" class="fechar" id="player-fecha" aria-label="Fechar">Fechar</button>
-  <video id="player-video" controls playsinline muted></video>
-  <div class="player-info"><h3 id="player-nome"></h3><p id="player-desc"></p><a class="botao botao-p" id="player-pedir" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir neste estilo no WhatsApp</a></div>
-</dialog>
+<div class="barra" id="barra"><span class="t"><b>Proposta sem compromisso</b>Resposta pelo WhatsApp</span><a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta</a></div>
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Vídeo"><video id="pv" controls playsinline></video><button class="fechar" id="fechar">Fechar</button></div>
 
-<script type="application/json" id="estilos-dados">{"explicativo-01-noir": {"nome": "Noir editorial", "desc": "Silhuetas e tipografia forte, ritmo de documentário curto.", "o": "h"}, "explicativo-02-gravura": {"nome": "Gravura", "desc": "Visual de livro antigo, para temas sérios ou históricos.", "o": "h"}, "explicativo-03-halftone": {"nome": "Halftone", "desc": "Textura de impressão e quadros de dossiê.", "o": "h"}, "explicativo-04-pictograma": {"nome": "Pictograma", "desc": "Figuras simples e formas geométricas, claro e direto.", "o": "h"}, "reel-01-risograph": {"nome": "Risograph", "desc": "Cores chapadas e textura de impressão.", "o": "v"}, "reel-02-colagem": {"nome": "Colagem de papel", "desc": "Recortes, fita e sobreposição.", "o": "v"}, "reel-03-lowpoly": {"nome": "Low poly", "desc": "Cenário em 3D simples e colorido.", "o": "v"}, "reel-04-tipografia": {"nome": "Tipografia cinética", "desc": "O texto é a animação.", "o": "v"}, "reel-05-checagem": {"nome": "Checagem", "desc": "Formato de \"é verdade ou mito?\" com selo e fonte.", "o": "v"}, "reel-06-camadas": {"nome": "Camadas", "desc": "Profundidade e movimento de câmera.", "o": "v"}, "destaque-multiplano-noir": {"nome": "Multiplano noir", "desc": "Arte em camadas com profundidade e som real, clima de documentário.", "o": "h", "poster": "assets/portfolio/destaque-multiplano-noir.jpg"}, "destaque-editorial-carimbo": {"nome": "Editorial com carimbos", "desc": "Visual de jornal com carimbos e recortes, bom para fatos e checagens.", "o": "h", "poster": "assets/portfolio/destaque-editorial-carimbo.jpg"}, "destaque-checagem-farmacia": {"nome": "Checagem", "desc": "Formato de \"é verdade ou mito?\" com selo e fonte.", "o": "v", "poster": "assets/portfolio/destaque-checagem-farmacia.jpg"}, "destaque-debate-editorial": {"nome": "Debate editorial", "desc": "Cobertura de debate em estilo de capa de jornal.", "o": "v", "poster": "assets/portfolio/destaque-debate-editorial.jpg"}, "destaque-debate-8bits": {"nome": "Debate em 8 bits", "desc": "A mesma cobertura, em videogame antigo.", "o": "v", "poster": "assets/portfolio/destaque-debate-8bits.jpg"}, "destaque-dashboard-terminal": {"nome": "Dashboard e terminal", "desc": "Números e telas de sistema para explicar dados e automações.", "o": "v", "poster": "assets/portfolio/destaque-dashboard-terminal.jpg"}, "destaque-ugc-cru": {"nome": "UGC cru", "desc": "Jeito de vídeo gravado no celular, natural e próximo.", "o": "v", "poster": "assets/portfolio/destaque-ugc-cru.jpg"}, "destaque-tipografia-cinetica": {"nome": "Tipografia cinética", "desc": "O texto é a animação.", "o": "v", "poster": "assets/portfolio/destaque-tipografia-cinetica.jpg"}, "destaque-pixel-art": {"nome": "Pixel art", "desc": "Cenas em pixel art, divertido e fácil de lembrar.", "o": "v", "poster": "assets/portfolio/destaque-pixel-art.jpg"}}</script>
-<script type="application/json" id="folha-dados">{"h": [{"id": "destaque-multiplano-noir", "nome": "Multiplano noir", "w": 640, "h": 360}, {"id": "destaque-editorial-carimbo", "nome": "Editorial com carimbos", "w": 640, "h": 360}], "v": [{"id": "destaque-checagem-farmacia", "nome": "Checagem", "w": 420, "h": 746}, {"id": "destaque-debate-editorial", "nome": "Debate editorial", "w": 420, "h": 746}, {"id": "destaque-debate-8bits", "nome": "Debate em 8 bits", "w": 420, "h": 746}, {"id": "destaque-dashboard-terminal", "nome": "Dashboard e terminal", "w": 420, "h": 746}, {"id": "destaque-ugc-cru", "nome": "UGC cru", "w": 420, "h": 746}, {"id": "destaque-tipografia-cinetica", "nome": "Tipografia cinética", "w": 420, "h": 746}, {"id": "destaque-pixel-art", "nome": "Pixel art", "w": 420, "h": 746}]}</script>
-<script>window.JGA_WA = "https://wa.me/5531998234864?text="; window.JGA_MSG = "Olá! Vi o estilo {nome} no site da JGA e quero um vídeo assim para a minha empresa.";</script>
-<script src="assets/js/home.js?v=1794098653" defer></script>
+<script src="a/gsap.min.js"></script>
+<script src="a/ScrollTrigger.min.js"></script>
+<script src="a/lenis.min.js"></script>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const temG = !!window.gsap && !reduz;
+
+/* ---------- topo e barra ---------- */
+const topo = $("#topo"), barra = $("#barra");
+const aoRolar = () => topo.classList.toggle("solido", scrollY > 30);
+addEventListener("scroll", aoRolar, { passive: true }); aoRolar();
+/* barra: ver a/v6.js */
+
+
+/* ---------- topo escuro sobre as secoes escuras ---------- */
+const topoEscuro = () => topo.classList.add("escuro");
+addEventListener("scroll", topoEscuro, { passive: true }); topoEscuro();
+
+/* ---------- seletor de estilo ---------- */
+const vE = $("#vEstilo");
+$$(".tab").forEach(t => t.addEventListener("click", () => {
+  $$(".tab").forEach(x => x.setAttribute("aria-pressed", x === t));
+  const troca = () => { vE.poster = `a/v/${t.dataset.v}.jpg`; vE.src = `a/v/${t.dataset.v}.mp4`; vE.play().catch(() => {}); };
+  if (!temG) return troca();
+  gsap.timeline().to(vE, { rotateY: 90, duration: .22, ease: "power2.in", onComplete: troca }).to(vE, { rotateY: 0, duration: .4, ease: "back.out(1.6)" });
+}));
+
+/* ---------- player ---------- */
+const player = $("#player"), pv = $("#pv");
+const fechar = () => { pv.pause(); pv.removeAttribute("src"); pv.load(); player.classList.remove("on"); };
+$$(".vid").forEach(b => b.addEventListener("click", () => { pv.src = `a/v/${b.dataset.v}.mp4`; player.classList.add("on"); pv.play().catch(() => {}); $("#fechar").focus(); }));
+$("#fechar").addEventListener("click", fechar);
+player.addEventListener("click", e => { if (e.target === player) fechar(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && player.classList.contains("on")) fechar(); });
+
+/* ---------- sem animacao: mostra tudo no estado final ---------- */
+if (!temG) {
+  
+} else {
+gsap.registerPlugin(ScrollTrigger);
+const lenis = new Lenis({ lerp: .1 });
+lenis.on("scroll", ScrollTrigger.update);
+gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+$$('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const alvo = $(a.getAttribute("href")); if (alvo) { e.preventDefault(); lenis.scrollTo(alvo, { offset: -70 }); } }));
+
+/* titulos que entram */
+$$(".cab, .site, .canal").forEach(el => gsap.from(el, { y: 30, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } }));
+
+const mm = gsap.matchMedia();
+
+/* parede de videos inclinada que endireita */
+
+
+
+/* numeros que contam */
+$$("[data-conta-velho]").forEach(b => { const o = { v: 0 }; gsap.to(o, { v: +b.dataset.conta, duration: 1.6, ease: "power2.out", onUpdate: () => b.textContent = Math.round(o.v), scrollTrigger: { trigger: b, start: "top 90%" } }); });
+
+/* autor */
+gsap.from(".foto .disco", { scale: .7, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".foto", start: "top 80%" } });
+gsap.from(".foto img", { scale: 1.15, opacity: 0, duration: 1.1, ease: "power3.out", scrollTrigger: { trigger: ".foto", start: "top 80%" } });
+
+/* fechamento */
+if (document.querySelector(".hora-g")) gsap.from(".hora-g", { y: 80, opacity: 0, duration: 1.1, ease: "power4.out", scrollTrigger: { trigger: ".fim", start: "top 70%" } });
+gsap.fromTo(".brilho", { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, ease: "none", scrollTrigger: { trigger: ".fim", start: "top bottom", end: "center center", scrub: true } });
+}
+}
+</script>
+<script src="a/v5.js"></script>
+<script src="a/fabrica.js"></script>
+<script src="a/v6.js"></script>
+<script src="a/v7.js"></script>
 </body>
 </html>

@@ -1,0 +1,25 @@
+/* ---------- filme de abertura: um so video, rolado quadro a quadro ---------- */
+.filme{position:relative;height:900vh;background:#0B0B0C;color:#F6F5F3}
+.filme-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.filme-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.filme-veu{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,8,9,.55) 0%,rgba(8,8,9,.18) 38%,rgba(8,8,9,0) 60%),linear-gradient(0deg,rgba(8,8,9,.5) 0%,rgba(8,8,9,0) 34%)}
+.filme-txt{position:absolute;left:0;right:0;bottom:15vh;height:clamp(220px,34vh,330px)}
+.ft{position:absolute;left:0;bottom:0;max-width:560px;opacity:0;filter:blur(16px);transform:translateY(18px);transition:opacity .8s var(--ease),filter .8s var(--ease),transform .8s var(--ease);pointer-events:none}
+.ft.on{opacity:1;filter:blur(0);transform:none;pointer-events:auto}
+.ft h1,.ft h2{font-weight:300;font-size:clamp(46px,6.6vw,104px);line-height:.98;letter-spacing:-.04em;text-shadow:0 2px 40px rgba(0,0,0,.35)}
+.ft p{margin-top:18px;font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:#E9E5DE;max-width:40ch;text-shadow:0 1px 20px rgba(0,0,0,.5)}
+.ft .btn{margin-top:26px}
+.filme-pe{position:absolute;left:0;right:0;bottom:5vh;display:flex;align-items:center;gap:12px;font:500 12px/1 "IBM Plex Mono",monospace;color:#D9D4CC}
+.fp-barra{flex:0 0 160px;height:1px;background:rgba(255,255,255,.22);position:relative}
+.fp-barra i{position:absolute;inset:0;background:#E5781B;transform-origin:0 50%;transform:scaleX(0)}
+.filme .rolar{bottom:5vh}
+@media (max-width:900px){
+  .filme{height:760vh}
+  .filme-v{object-position:72% 50%}
+  .filme-veu{background:linear-gradient(0deg,rgba(8,8,9,.78) 0%,rgba(8,8,9,.35) 42%,rgba(8,8,9,0) 65%)}
+  .filme-txt{bottom:11vh;height:300px}
+  .ft{right:0;max-width:none}
+  .ft h1,.ft h2{font-size:clamp(42px,12vw,60px)}
+  .filme-pe{bottom:4vh}
+  .filme .rolar{display:none}
+}
