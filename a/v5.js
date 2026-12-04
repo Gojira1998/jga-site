@@ -38,8 +38,20 @@
     { v: "c-loja", dom: "painel · Ateliê Terracota", tag: "Automação", cor: "#C2552B" },
     { v: "c-seguranca", dom: "painel · Norma SST", tag: "Automação", cor: "#F08A00" },
   ];
-  const caixa = $(".p-videos"), fita = $(".p-fita"), dom = $(".p-dom"), tag = $(".p-tag"), brilho = $(".p-brilho");
-  const vids = V.map((o, i) => {
+  if (mob) {
+    $$(".p-item").forEach(it => {
+      const a = +it.dataset.a, cel = document.createElement("div"); cel.className = "p-cel";
+      const v = document.createElement("video"); v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none";
+      v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
+      const bt = $$(".p-chips button", it);
+      const poe = i => { const b = P + V[i].v + "-540"; v.poster = b + ".jpg"; v.dataset.src = b + ".mp4"; cel.style.setProperty("--cor", V[i].cor);
+        bt.forEach(x => x.classList.toggle("on", +x.dataset.i === i)); if (v.getAttribute("src")) { v.src = v.dataset.src; if (!reduz) v.play().catch(() => {}); } };
+      poe(a); cel.appendChild(v); it.prepend(cel); io.observe(v);
+      bt.forEach(x => x.addEventListener("click", () => poe(+x.dataset.i)));
+    });
+  }
+  const caixa = mob ? null : $(".p-videos"), fita = $(".p-fita"), dom = $(".p-dom"), tag = $(".p-tag"), brilho = $(".p-brilho");
+  const vids = mob ? [] : V.map((o, i) => {
     const v = document.createElement("video"); v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none";
     v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
     const base = mob ? o.v + "-540" : (o.d || o.v) + "-1280";
@@ -57,7 +69,7 @@
     $$(".p-chips button").forEach(b => b.classList.toggle("on", +b.dataset.i === i));
     if (lam !== false && ant >= 0 && temG) gsap.fromTo(".p-lamina", { xPercent: -160, opacity: 1 }, { xPercent: 360, duration: .6, ease: "power2.inOut", onComplete: () => gsap.set(".p-lamina", { opacity: 0 }) });
   }
-  $$(".p-chips button").forEach(b => b.addEventListener("click", () => { const it = b.closest(".p-item"); escolha[itens.indexOf(it)] = +b.dataset.i; ativar(+b.dataset.i); }));
+  if (!mob) $$(".p-chips button").forEach(b => b.addEventListener("click", () => { const it = b.closest(".p-item"); escolha[itens.indexOf(it)] = +b.dataset.i; ativar(+b.dataset.i); }));
   let itemAt = -1;
   function medir() {
     const linha = innerHeight * (mob ? .72 : .5);
@@ -70,9 +82,9 @@
     if (!mob) { const lr = $(".pal-lista").getBoundingClientRect(); const pr = Math.min(1, Math.max(0, (linha - lr.top) / lr.height)); $(".agulha").style.left = (pr * 100) + "%"; }
   }
   const sec = $(".pal");
-  new IntersectionObserver(([e]) => { if (!e.isIntersecting) vids.forEach(v => v.pause()); else if (at >= 0 && !reduz) vids[at].play().catch(() => {}); }).observe(sec);
-  let pend = false; addEventListener("scroll", () => { if (!pend) { pend = true; requestAnimationFrame(() => { pend = false; medir(); }); } }, { passive: true });
-  ativar(0, false); medir();
+  if (!mob) new IntersectionObserver(([e]) => { if (!e.isIntersecting) vids.forEach(v => v.pause()); else if (at >= 0 && !reduz) vids[at].play().catch(() => {}); }).observe(sec);
+  let pend = false; if (!mob) addEventListener("scroll", () => { if (!pend) { pend = true; requestAnimationFrame(() => { pend = false; medir(); }); } }, { passive: true });
+  if (!mob) ativar(0, false), medir();
 
   /* ---------- capas ---------- */
   const CAP1 = ["site-clinica", "site-academia", "site-pet", "site-salao", "site-imobiliaria", "site-loja", "site-restaurante", "site-seguranca"];

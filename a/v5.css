@@ -81,14 +81,11 @@
   .abre .rolar{display:none}
   .zoom{clip-path:inset(30% 32% 40% 32% round 14px)}
   .pal-grade{display:flex;flex-direction:column}
-  .pal-palco{order:-1;align-self:stretch}
-  .pal-palco{position:sticky;top:64px;z-index:2;height:calc(min(46vh,420px) + 40px);display:flex;justify-content:center;padding-bottom:30px;
-    background:linear-gradient(#0B0B0C 80%,rgba(11,11,12,0))}
-  .p-tela{height:100%;aspect-ratio:9/16.6;border-radius:30px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),inset 0 0 0 2px #2A2A2B}
-  .p-barra,.p-fita{display:none}
-  .p-videos{aspect-ratio:auto;height:100%}
-  .p-brilho{inset:0 10%}
-  .p-item{min-height:62vh;justify-content:flex-start;padding-top:8vh}
+  .pal-palco{display:none}
+  .p-item{min-height:0;justify-content:flex-start;padding:7vh 0 3vh;opacity:1}
+  .p-cel{position:relative;width:min(64vw,290px);aspect-ratio:9/16.6;margin:0 auto 22px;border-radius:30px;overflow:hidden;background:#111114;
+    box-shadow:0 30px 70px -24px color-mix(in srgb,var(--cor,#E5781B) 55%,transparent),0 30px 60px -20px rgba(0,0,0,.9),inset 0 0 0 2px #2A2A2B}
+  .p-cel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
   .capas-fila img{width:220px}
 }
 @media (prefers-reduced-motion:reduce){.fita-trilho{animation:none}}
