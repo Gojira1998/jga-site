@@ -293,7 +293,7 @@ section{position:relative}
 @media (max-width:900px){.servicos{grid-template-columns:1fr}}
 
 /* trabalhos no ar */
-.trab{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.trab{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:26px}
 .site{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--chao-2);border:1px solid #2c2c2c}
 .site .shot{aspect-ratio:3/2;overflow:hidden}
 .site .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
@@ -305,6 +305,30 @@ section{position:relative}
 .site .ver{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:var(--luz);border-bottom:1.5px solid var(--laranja)}
 @media (max-width:900px){.trab{grid-template-columns:1fr}}
 
+
+
+/* vitrine de trabalhos (13/12) */
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.vit>*{min-width:0}
+.vcard{background:var(--chao-2);border:1px solid #2c2c2c;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.vwide{grid-column:1/-1}
+.vtxt{padding:20px 22px 16px}
+.vtxt small{font-size:13px;color:var(--laranja);font-weight:600}
+.vtxt h3{margin:6px 0 6px;color:var(--luz)}
+.vtxt p{font-size:15px;color:var(--luz-suave);max-width:640px}
+.vrail{display:flex;gap:14px;overflow-x:auto;padding:4px 22px 22px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.vrail img{height:min(420px,62vw);width:auto;flex:none;border-radius:10px;scroll-snap-align:start;background:#111}
+.vpar{display:flex;gap:14px;align-items:flex-start;padding:4px 22px 22px;margin-top:auto}
+.vpar img{border-radius:10px;background:#111;width:auto;min-width:0}
+.vpar img:first-child{flex:1.2 1 0;max-width:62%;height:auto}
+.vpar img.st{flex:1 1 0;max-width:38%;height:auto}
+.vvid{flex-direction:row;align-items:center}
+.vvid .vtxt{flex:0 0 34%;padding:28px}
+.vplay{position:relative;flex:1;margin:18px 18px 18px 0;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.vplay img,.vplay video{width:100%;height:100%;object-fit:cover;display:block}
+.vbtn{position:absolute;inset:0;margin:auto;width:78px;height:78px;border-radius:50%;border:0;background:var(--laranja);cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,.45);transition:transform .2s}
+.vbtn:hover{transform:scale(1.08)}
+.vbtn i{position:absolute;left:31px;top:24px;border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+@media (max-width:900px){.vit{grid-template-columns:minmax(0,1fr)}.vvid{flex-direction:column;align-items:stretch}.vvid .vtxt{flex:none;padding:20px 22px 12px}.vplay{margin:0 18px 18px}.vbtn{width:64px;height:64px}.vbtn i{left:25px;top:19px;border-left-width:20px;border-top-width:13px;border-bottom-width:13px}}
 
 /* canais */
 .canais-cab{margin-top:80px;max-width:640px}
@@ -425,10 +449,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="JGA Serviços de I.A, início"><img src="a/img/logo-lockup.svg" alt="JGA" width="150" height="40"></a>
     <nav aria-label="Seções">
+      <a href="#trabalhos">Trabalhos</a>
       <a href="#servicos">Serviços</a>
       <a href="#fabrica">Funcionando</a>
       <a href="#estilos">Estilos</a>
-      <a href="#trabalhos">Trabalhos</a>
       <a href="#perguntas">Dúvidas</a>
     </nav>
     <a class="btn btn-wa" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20JGA%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta</a>
@@ -484,6 +508,81 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
   <span>Clínica</span><span>Academia</span><span>Pet shop</span><span>Salão</span><span>Imobiliária</span><span>Loja</span><span>Restaurante</span><span>Segurança do trabalho</span><span>Oficina</span><span>Barbearia</span><span>Escola</span><span>Contabilidade</span>
   <span>Clínica</span><span>Academia</span><span>Pet shop</span><span>Salão</span><span>Imobiliária</span><span>Loja</span><span>Restaurante</span><span>Segurança do trabalho</span><span>Oficina</span><span>Barbearia</span><span>Escola</span><span>Contabilidade</span>
 </div></div>
+
+<section class="bloco chao" id="trabalhos" aria-labelledby="t-trab">
+  <div class="wrap">
+    <div class="cab">
+      <span class="etiqueta">Trabalhos</span>
+      <h2 id="t-trab">Não é promessa. <em>Já está no ar.</em></h2>
+      <p class="lead">Posts, stories, vídeos e sites feitos pela JGA para empresas de verdade.</p>
+    </div>
+
+    <div class="vit">
+      <article class="vcard vwide">
+        <div class="vtxt"><small>Pet shop e veterinária, Sete Lagoas</small><h3>Agrosete e PetVet</h3><p>Posts e stories do mês de dezembro: promoção, saúde do pet e datas da loja, cada peça com foto própria e o WhatsApp da loja.</p></div>
+        <div class="vrail" tabindex="0" aria-label="Posts e stories da Agrosete e PetVet">
+          <img src="a/img/trab/agro-tosa.webp" width="640" height="800" loading="lazy" alt="Post da Agrosete: tosa de Natal até dia 18">
+          <img src="a/img/trab/agro-vacina.webp" width="640" height="800" loading="lazy" alt="Post da PetVet: vacina em dia pra viajar tranquilo">
+          <img src="a/img/trab/agro-st-bandana.webp" class="st" width="420" height="747" loading="lazy" alt="Story da Agrosete com enquete da bandana de Natal">
+          <img src="a/img/trab/agro-ceia.webp" width="640" height="800" loading="lazy" alt="Post sobre o que o pet não pode comer na ceia">
+          <img src="a/img/trab/agro-fogos.webp" width="640" height="800" loading="lazy" alt="Post da PetVet sobre pet com medo de fogos">
+          <img src="a/img/trab/agro-st-cantinho.webp" class="st" width="420" height="747" loading="lazy" alt="Story da PetVet sobre cantinho seguro">
+          <img src="a/img/trab/agro-enfeites.webp" width="640" height="800" loading="lazy" alt="Post da PetVet sobre enfeites de Natal e perigo escondido">
+          <img src="a/img/trab/agro-st-virada.webp" class="st" width="420" height="747" loading="lazy" alt="Story da Agrosete sobre virada segura">
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="vtxt"><small>Saúde ocupacional</small><h3>Aptos</h3><p>Post e story da promoção de Natal, na paleta da marca.</p></div>
+        <div class="vpar"><img src="a/img/trab/aptos-post.webp" width="720" height="900" loading="lazy" alt="Post da Aptos Ocupacional: 30% de desconto na primeira mensalidade"><img src="a/img/trab/aptos-story.webp" class="st" width="420" height="747" loading="lazy" alt="Story da Aptos Ocupacional com a promoção de Natal"></div>
+      </article>
+
+      <article class="vcard">
+        <div class="vtxt"><small>Engenharia de segurança e medicina do trabalho</small><h3>AST</h3><p>Post e story do treinamento de EPI, em azul e verde da marca.</p></div>
+        <div class="vpar"><img src="a/img/trab/ast-post.webp" width="720" height="900" loading="lazy" alt="Post da AST sobre treinamento de EPI"><img src="a/img/trab/ast-story.webp" class="st" width="420" height="747" loading="lazy" alt="Story da AST sobre treinamento de EPI"></div>
+      </article>
+
+      <article class="vcard vwide vvid">
+        <div class="vtxt"><small>Vídeo de apresentação comercial</small><h3>Gestão SST, da DuoSST</h3><p>Um vídeo de 3 minutos que apresenta o app: o problema, as telas de cada profissional, os indicadores e a implantação em 4 passos.</p></div>
+        <div class="vplay" data-vplay>
+          <img src="a/img/trab/duosst-poster.webp" width="1280" height="720" loading="lazy" alt="Quadro do vídeo de apresentação do Gestão SST">
+          <button type="button" class="vbtn" aria-label="Assistir ao vídeo do Gestão SST"><i></i></button>
+        </div>
+      </article>
+    </div>
+
+    <div class="canais-cab" style="margin-top:80px">
+      <h3>Sites e páginas no ar</h3>
+      <p>Endereços reais, abertos em outra aba.</p>
+    </div>
+    <div class="trab">
+      <a class="site" href="https://duosst.com.br/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-site.jpg" alt="Site da DUO SST" loading="lazy"></div><div class="txt"><small>Site institucional</small><h3>Empresa de segurança do trabalho</h3><p>Serviços, treinamentos de NR com compra online ou presencial e WhatsApp em todas as páginas.</p><span class="ver">Ver o site no ar</span></div></a>
+      <a class="site" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-campanha.jpg" alt="Página da campanha Outubro Rosa da DUO SST" loading="lazy"></div><div class="txt"><small>Landing page</small><h3>Campanha com venda direta</h3><p>Uma página só pra vender uma palestra em vídeo: oferta, preço, garantia de 7 dias e compra.</p><span class="ver">Ver a página no ar</span></div></a>
+    </div>
+
+    <div class="canais-cab">
+      <h3>Canais no YouTube criados do zero</h3>
+      <p>Roteiro, voz, animação, capa e publicação feitos pela JGA, com IA e revisão humana.</p>
+    </div>
+    <div class="canais">
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/pv07.jpg" alt="Capa de vídeo de um canal de psicologia" loading="lazy"></div>
+        <div class="txt"><span><b>Canal de psicologia</b><small>Relacionamento e mente, em português</small></span></div>
+        <p class="prova"><strong>62,7 mil</strong> visualizações num vídeo só, a maior parte vinda da página inicial do YouTube</p>
+      </div>
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/lnen.jpg" alt="Capa de vídeo de um canal nerd em inglês" loading="lazy"></div>
+        <div class="txt"><span><b>Canal nerd em inglês</b><small>Lutas e teorias de anime, games e heróis</small></span></div>
+        <p class="prova">Lutas em <strong>pixel art animadas em código</strong>, com câmera de cinema e narração</p>
+      </div>
+      <div class="canal">
+        <div class="thumbs"><img src="a/img/canais/lnbr.jpg" alt="Capa de vídeo de um canal nerd em português" loading="lazy"></div>
+        <div class="txt"><span><b>Canal nerd em português</b><small>A versão brasileira, com voz em português</small></span></div>
+        <p class="prova">O mesmo vídeo <strong>adaptado pra outro idioma</strong>: texto, voz e capa</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ===== VIRADA (v6): antes e depois com a chave que liga sozinha ===== -->
 <section class="v6-sec virada" aria-labelledby="t-vir">
@@ -698,42 +797,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
   </div>
 </section>
 
-<section class="bloco chao" id="trabalhos" aria-labelledby="t-trab">
-  <div class="wrap">
-    <div class="cab">
-      <span class="etiqueta">Trabalhos no ar</span>
-      <h2 id="t-trab">Não é promessa. <em>Já está no ar.</em></h2>
-      <p class="lead">Sites, páginas de venda e vídeos feitos pela JGA para empresas de verdade.</p>
-    </div>
-    <div class="trab">
-      <a class="site" href="https://duosst.com.br/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-site.jpg" alt="Site da DUO SST" loading="lazy"></div><div class="txt"><small>Site institucional</small><h3>Empresa de segurança do trabalho</h3><p>Serviços, treinamentos de NR com compra online ou presencial e WhatsApp em todas as páginas.</p><span class="ver">Ver o site no ar</span></div></a>
-      <a class="site" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener"><div class="shot"><img src="a/img/duo-campanha.jpg" alt="Página da campanha Outubro Rosa da DUO SST" loading="lazy"></div><div class="txt"><small>Landing page</small><h3>Campanha com venda direta</h3><p>Uma página só pra vender uma palestra em vídeo: oferta, preço, garantia de 7 dias e compra.</p><span class="ver">Ver a página no ar</span></div></a>
-      <div class="site"><div class="shot"><img src="a/img/aliment-loja.jpg" alt="Site da Aliment, loja de produtos naturais" loading="lazy"></div><div class="txt"><small>Site e catálogo</small><h3>Loja de produtos naturais</h3><p>Produtos por categoria, blog e atendimento direto pelo WhatsApp, em tons de verde e bege.</p></div></div>
-    </div>
 
-    <div class="canais-cab">
-      <h3>Canais no YouTube criados do zero</h3>
-      <p>Roteiro, voz, animação, capa e publicação feitos pela JGA, com IA e revisão humana.</p>
-    </div>
-    <div class="canais">
-      <div class="canal">
-        <div class="thumbs"><img src="a/img/canais/pv07.jpg" alt="Capa de vídeo de um canal de psicologia" loading="lazy"></div>
-        <div class="txt"><span><b>Canal de psicologia</b><small>Relacionamento e mente, em português</small></span></div>
-        <p class="prova"><strong>62,7 mil</strong> visualizações num vídeo só, a maior parte vinda da página inicial do YouTube</p>
-      </div>
-      <div class="canal">
-        <div class="thumbs"><img src="a/img/canais/lnen.jpg" alt="Capa de vídeo de um canal nerd em inglês" loading="lazy"></div>
-        <div class="txt"><span><b>Canal nerd em inglês</b><small>Lutas e teorias de anime, games e heróis</small></span></div>
-        <p class="prova">Lutas em <strong>pixel art animadas em código</strong>, com câmera de cinema e narração</p>
-      </div>
-      <div class="canal">
-        <div class="thumbs"><img src="a/img/canais/lnbr.jpg" alt="Capa de vídeo de um canal nerd em português" loading="lazy"></div>
-        <div class="txt"><span><b>Canal nerd em português</b><small>A versão brasileira, com voz em português</small></span></div>
-        <p class="prova">O mesmo vídeo <strong>adaptado pra outro idioma</strong>: texto, voz e capa</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="bloco" aria-labelledby="t-quem">
   <div class="wrap">
@@ -922,5 +986,8 @@ gsap.fromTo(".brilho", { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, ease: 
 <script src="a/fabrica.js"></script>
 <script src="a/v6.js"></script>
 <script src="a/v7.js"></script>
+<script>
+document.querySelectorAll('[data-vplay]').forEach(function(b){var btn=b.querySelector('.vbtn');btn.addEventListener('click',function(){var v=document.createElement('video');v.src='a/img/trab/duosst-gestao-sst.mp4';v.poster=b.querySelector('img').src;v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='auto';b.innerHTML='';b.appendChild(v);v.play().catch(function(){});});});
+</script>
 </body>
 </html>
